@@ -63,7 +63,8 @@ Options:
     "downloadsPeriod": "last-month",          // last-day | last-week | last-month
     "cacheDuration": "1h",                    // disk cache TTL: "1h", "1d", "60s", etc.
     "outputDir": "docs",                      // directory for report.json
-    "concurrency": 8
+    "concurrency": 8,
+    "pprFrameworks": ["11ty"]                 // prototype-pollution-report frameworks (see Security)
   },
 
   "scoring": { /* see below */ }
@@ -292,6 +293,8 @@ Why this rather than GitHub's Dependabot alerts:
   there's nothing to filter out.
 - **npm packages only** — templates, unpublished repos, and docs sites report
   `null` and get no security signal.
+
+When [prototype-pollution-report](https://ppr.zachleat.dev/api/index.json) audited the same stable version within the last 2 days, its real `npm audit` total replaces the deps.dev count, and `auditSource` records which was used (`"ppr"` or `"deps.dev"`).
 
 `prereleaseVulnerabilities` is the same count for `prereleaseVersion`, the highest-semver prerelease ahead of `latest` (otherwise `null`), and isn't scored. That same prerelease sets `prerelease: true` and supplies `description`.
 

@@ -9,7 +9,7 @@ import {
   fetchFilesAcrossRepos,
   fetchReleaseUrls,
 } from "./lib/github.js";
-import { auditPackages } from "./lib/audit.js";
+import { auditPackages, pprAuditCounts } from "./lib/audit.js";
 import { fetchCdnHistory } from "./lib/cdn.js";
 import { setDryRun } from "./lib/fetch.js";
 import {
@@ -86,6 +86,11 @@ function fmtCount(n) {
   return String(n);
 }
 
+function fmtThousands(n) {
+  if (n < 1_000) return String(n);
+  return (n / 1_000).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "k";
+}
+
 function fmtDate(iso) {
   return iso ? iso.slice(0, 10) : "—";
 }
@@ -97,8 +102,7 @@ function renderTable(rows, color, limit) {
   const cols = [
     { h: "Score", w: 6, get: (r) => r.score.toFixed(1), align: "right" },
     { h: "Package", w: 32, get: (r) => r.packageName || r.nameWithOwner },
-    { h: "Owner", w: 10, get: (r) => r.owner },
-    { h: "Downloads", w: 10, get: (r) => fmtCount(r.downloads), align: "right" },
+    { h: "Downloads", w: 10, get: (r) => fmtThousands(r.downloads), align: "right" },
     { h: "Stars", w: 6, get: (r) => fmtCount(r.stars), align: "right" },
     { h: "Last publish", w: 12, get: (r) => fmtDate(r.lastPublish) },
     { h: "Issues", w: 6, get: (r) => String(r.openIssues), align: "right" },
@@ -122,15 +126,19 @@ function renderTable(rows, color, limit) {
   console.log(c("2", "-".repeat(header.length)));
 
   for (const r of shown) {
+    // Strike per cell (gaps included), since each colored cell's reset would end a row-wide strike.
+    const strike = r.isArchived || r.npmDeprecated ? "9" : "";
+    const style = (code, s) =>
+      code || strike ? c([strike, code].filter(Boolean).join(";"), s) : s;
     const line = cols
       .map((col) => {
         const cell = pad(col.get(r), col.w, col.align);
-        if (col.h === "Score") return c(scoreColor(r.score), cell);
+        if (col.h === "Score") return style(scoreColor(r.score), cell);
         if (col.h === "Vulns" && r.openVulnerabilities > 0)
-          return c("31", cell); // red — an open security problem
-        return cell;
+          return style("31", cell); // red — an open security problem
+        return style("", cell);
       })
-      .join("  ");
+      .join(style("", "  "));
     console.log(line);
   }
 
@@ -365,6 +373,12 @@ async function main() {
     duration: cacheDuration,
     concurrency: options.concurrency || 8,
   });
+  const pprCounts = await pprAuditCounts(options.pprFrameworks ?? ["11ty"]);
+  // PPR's count wins only when it audited the same stable version this report does.
+  const pprFor = (name, version) => {
+    const p = pprCounts.get(name);
+    return p && p.version === version ? p : null;
+  };
 
   // One lookup per distinct version: the last publish plus each recent publish.
   const releaseKey = (repo, version) =>
@@ -553,8 +567,12 @@ async function main() {
       // Only meaningful for actual npm packages, so templates / unpublished
       // repos / docs sites report null.
       openVulnerabilities: published
-        ? vulnByPackage.get(`${repo.packageName}@${npm?.latestVersion}`)
+        ? pprFor(repo.packageName, npm?.latestVersion)?.total ??
+          vulnByPackage.get(`${repo.packageName}@${npm?.latestVersion}`)
             ?.vulnerabilities ?? null
+        : null,
+      auditSource: published
+        ? pprFor(repo.packageName, npm?.latestVersion) ? "ppr" : "deps.dev"
         : null,
       // Same count for the highest prerelease ahead of `latest`; reported only, not scored.
       prereleaseVulnerabilities:
