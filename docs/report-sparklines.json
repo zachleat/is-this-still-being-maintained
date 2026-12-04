@@ -1,6 +1,25 @@
 {
-  "count": 96,
+  "count": 97,
   "packages": {
+    "@11ty/advent-calendar": {
+      "publishCount": 5,
+      "firstPublish": "2026-12-03T15:06:57.909Z",
+      "lastPublish": "2026-12-03T20:51:53.303Z",
+      "monthlyReleases": {
+        "start": "2026-12",
+        "counts": [
+          5
+        ]
+      },
+      "monthlyDownloads": {
+        "start": null,
+        "counts": []
+      },
+      "monthlyCdnHits": {
+        "start": null,
+        "counts": []
+      }
+    },
     "@11ty/chokidar-with-glob-support": {
       "publishCount": 6,
       "firstPublish": "2026-10-15T15:41:44.143Z",
@@ -2645,9 +2664,9 @@
       }
     },
     "@11ty/font-awesome": {
-      "publishCount": 14,
+      "publishCount": 15,
       "firstPublish": "2025-01-29T21:10:33.526Z",
-      "lastPublish": "2026-09-16T19:22:42.346Z",
+      "lastPublish": "2026-12-04T14:39:43.331Z",
       "monthlyReleases": {
         "start": "2025-01",
         "counts": [
@@ -2669,6 +2688,9 @@
           0,
           0,
           0,
+          0,
+          0,
+          1,
           0,
           0,
           1
