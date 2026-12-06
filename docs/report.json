@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-05T20:16:51.926Z",
+  "generatedAt": "2026-12-06T07:03:17.162Z",
   "healthRating": 99.3,
   "healthRatingHistory": [
-    99,
     99.1,
     99,
     99,
@@ -10,6 +9,7 @@
     99.2,
     99.3,
     99.1,
+    99.3,
     99.3,
     99.3
   ],
@@ -113,7 +113,7 @@
       "publishCount": 6,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1109,
+      "downloads": 1201,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 837,
@@ -124,7 +124,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 1,
-        "staleness": 0.001,
+        "staleness": 0.002,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -133,12 +133,13 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.508,
+        "downloadsSub": 0.513,
         "starsSub": 0,
-        "popularity": 0.431,
-        "importance": 0.602
+        "popularity": 0.436,
+        "importance": 0.605
       },
       "scoreHistory": [
+        0,
         0,
         0
       ],
@@ -195,7 +196,7 @@
       "score": 0.1,
       "breakdown": {
         "activityDays": 22,
-        "staleness": 0.03,
+        "staleness": 0.031,
         "issuesSub": 0.192,
         "prsSub": 0,
         "backlogSeverity": 0.058,
@@ -215,7 +216,7 @@
         0,
         0,
         0,
-        0,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -297,7 +298,7 @@
       "publishCount": 6,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 838267,
+      "downloads": 884946,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 813816,
@@ -305,10 +306,10 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 0.1,
+      "score": 0.2,
       "breakdown": {
-        "activityDays": 16,
-        "staleness": 0.022,
+        "activityDays": 17,
+        "staleness": 0.023,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -317,10 +318,10 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.002,
-        "downloadsSub": 0.987,
+        "downloadsSub": 0.991,
         "starsSub": 0.301,
-        "popularity": 0.884,
-        "importance": 0.919
+        "popularity": 0.888,
+        "importance": 0.921
       },
       "scoreHistory": [
         0.1,
@@ -332,7 +333,7 @@
         0.1,
         0.1,
         0.1,
-        0.1
+        0.2
       ],
       "scoreHistoryWeekly": [
         0,
@@ -342,7 +343,7 @@
         0,
         0,
         0.1,
-        0.1
+        0.2
       ]
     },
     {
@@ -434,7 +435,7 @@
       "publishCount": 12,
       "prereleaseVersion": "4.0.0-alpha.12",
       "prerelease": true,
-      "downloads": 3674,
+      "downloads": 3741,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 4929,
@@ -442,9 +443,9 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 0,
+      "score": 0.1,
       "breakdown": {
-        "activityDays": 1,
+        "activityDays": 2,
         "staleness": 0.002,
         "issuesSub": 0.475,
         "prsSub": 0.267,
@@ -454,13 +455,12 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.001,
-        "downloadsSub": 0.594,
+        "downloadsSub": 0.596,
         "starsSub": 1,
-        "popularity": 0.655,
+        "popularity": 0.656,
         "importance": 0.759
       },
       "scoreHistory": [
-        0.2,
         0,
         0.1,
         0.1,
@@ -469,7 +469,8 @@
         0.1,
         0,
         0,
-        0
+        0,
+        0.1
       ],
       "scoreHistoryWeekly": [
         0.6,
@@ -490,7 +491,7 @@
         0.1,
         0.1,
         0.1,
-        0
+        0.1
       ]
     },
     {
@@ -582,7 +583,7 @@
       "publishCount": 11,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1518,
+      "downloads": 1517,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 3765,
@@ -593,7 +594,7 @@
       "score": 1.2,
       "breakdown": {
         "activityDays": 368,
-        "staleness": 0.504,
+        "staleness": 0.505,
         "issuesSub": 0.121,
         "prsSub": 0,
         "backlogSeverity": 0.036,
@@ -691,7 +692,7 @@
       "score": 2.5,
       "breakdown": {
         "activityDays": 466,
-        "staleness": 0.638,
+        "staleness": 0.639,
         "issuesSub": 0,
         "prsSub": 0.169,
         "backlogSeverity": 0.118,
@@ -823,7 +824,7 @@
       "publishCount": 11,
       "prereleaseVersion": "5.0.0-alpha.3",
       "prerelease": true,
-      "downloads": 8963437,
+      "downloads": 9025294,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 22319148,
@@ -831,10 +832,10 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 0.1,
+      "score": 0.2,
       "breakdown": {
-        "activityDays": 16,
-        "staleness": 0.022,
+        "activityDays": 17,
+        "staleness": 0.023,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -858,7 +859,7 @@
         0.1,
         0.1,
         0.1,
-        0.1
+        0.2
       ],
       "scoreHistoryWeekly": [
         1.5,
@@ -880,7 +881,7 @@
         0,
         0,
         0.1,
-        0.1
+        0.2
       ]
     },
     {
@@ -962,7 +963,7 @@
       "publishCount": 8,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 6743804,
+      "downloads": 6802153,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 8332184,
@@ -972,8 +973,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 33,
-        "staleness": 0.045,
+        "activityDays": 34,
+        "staleness": 0.046,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -1110,7 +1111,7 @@
       "publishCount": 222,
       "prereleaseVersion": "4.0.0-alpha.12",
       "prerelease": true,
-      "downloads": 9289220,
+      "downloads": 9304451,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 23908144,
@@ -1120,7 +1121,7 @@
       "npmError": null,
       "score": 0.1,
       "breakdown": {
-        "activityDays": 1,
+        "activityDays": 2,
         "staleness": 0.002,
         "issuesSub": 0.475,
         "prsSub": 0.267,
@@ -1136,7 +1137,6 @@
         "importance": 1
       },
       "scoreHistory": [
-        0.3,
         0,
         0.1,
         0.1,
@@ -1145,6 +1145,7 @@
         0.1,
         0,
         0,
+        0.1,
         0.1
       ],
       "scoreHistoryWeekly": [
@@ -1259,7 +1260,7 @@
       "publishCount": 11,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 2889,
+      "downloads": 2887,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 11455,
@@ -1270,7 +1271,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 722,
-        "staleness": 0.989,
+        "staleness": 0.99,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -1393,7 +1394,7 @@
       "publishCount": 7,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 6799,
+      "downloads": 6826,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 47569,
@@ -1403,7 +1404,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 1366,
+        "activityDays": 1367,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -1596,7 +1597,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 442,
+      "downloads": 451,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 1355,
@@ -1616,10 +1617,10 @@
         "securitySub": 0.289,
         "security": 0.145,
         "attention": 0,
-        "downloadsSub": 0.441,
+        "downloadsSub": 0.443,
         "starsSub": 0.228,
-        "popularity": 0.409,
-        "importance": 0.586
+        "popularity": 0.41,
+        "importance": 0.587
       },
       "scoreHistory": [
         0,
@@ -1670,7 +1671,7 @@
       "description": "A minimal, modern, generic, hot-reloading local web server to help web developers.",
       "sourceRepo": "11ty/dev-server",
       "stars": 108,
-      "openIssues": 14,
+      "openIssues": 15,
       "closedIssues": 102,
       "openPRs": 1,
       "mergedPRs": 33,
@@ -1745,7 +1746,7 @@
       "publishCount": 43,
       "prereleaseVersion": "3.0.0-alpha.17",
       "prerelease": true,
-      "downloads": 8036011,
+      "downloads": 8051874,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 14377828,
@@ -1757,10 +1758,10 @@
       "breakdown": {
         "activityDays": 5,
         "staleness": 0.007,
-        "issuesSub": 0.475,
+        "issuesSub": 0.486,
         "prsSub": 0.169,
-        "backlogSeverity": 0.26,
-        "demand": 0.26,
+        "backlogSeverity": 0.264,
+        "demand": 0.264,
         "neglect": 0.002,
         "securitySub": 0,
         "security": 0,
@@ -1771,7 +1772,6 @@
         "importance": 0.953
       },
       "scoreHistory": [
-        0,
         0.1,
         0.1,
         0.1,
@@ -1780,6 +1780,7 @@
         0.1,
         0.1,
         0.1,
+        0.2,
         0.2
       ],
       "scoreHistoryWeekly": [
@@ -1894,7 +1895,7 @@
       "publishCount": 24,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1619744,
+      "downloads": 1621424,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 4430194,
@@ -1920,14 +1921,14 @@
         "importance": 0.958
       },
       "scoreHistory": [
+        0,
+        0.1,
+        0.1,
+        0,
+        0,
+        0.1,
+        0.1,
         0.2,
-        0,
-        0.1,
-        0.1,
-        0,
-        0,
-        0.1,
-        0.1,
         0.2,
         0.2
       ],
@@ -2043,7 +2044,7 @@
       "publishCount": 79,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1186855,
+      "downloads": 1188541,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 3516808,
@@ -2069,7 +2070,6 @@
         "importance": 0.971
       },
       "scoreHistory": [
-        0.6,
         0,
         0.1,
         0.1,
@@ -2077,6 +2077,7 @@
         0,
         0.1,
         0.1,
+        0.2,
         0.2,
         0.2
       ],
@@ -2192,7 +2193,7 @@
       "publishCount": 20,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 846553,
+      "downloads": 849189,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 3225276,
@@ -2202,16 +2203,16 @@
       "npmError": null,
       "score": 0.6,
       "breakdown": {
-        "activityDays": 18,
-        "staleness": 0.025,
+        "activityDays": 19,
+        "staleness": 0.026,
         "issuesSub": 0.475,
         "prsSub": 0.169,
         "backlogSeverity": 0.26,
         "demand": 0.26,
-        "neglect": 0.006,
+        "neglect": 0.007,
         "securitySub": 0,
         "security": 0,
-        "attention": 0.006,
+        "attention": 0.007,
         "downloadsSub": 0.988,
         "starsSub": 0.548,
         "popularity": 0.922,
@@ -2219,13 +2220,13 @@
       },
       "scoreHistory": [
         0.3,
-        0.3,
         0.4,
         0.4,
         0.4,
         0.5,
         0.5,
         0.5,
+        0.6,
         0.6,
         0.6
       ],
@@ -2341,7 +2342,7 @@
       "publishCount": 24,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 6977243,
+      "downloads": 6994178,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 9418550,
@@ -2369,12 +2370,12 @@
       "scoreHistory": [
         0.3,
         0.3,
-        0.3,
         0.4,
         0.4,
         0.4,
         0,
         0,
+        0.1,
         0.1,
         0.1
       ],
@@ -2455,7 +2456,7 @@
       "publishCount": 3,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 43156,
+      "downloads": 43265,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 167468,
@@ -2466,7 +2467,7 @@
       "score": 3.7,
       "breakdown": {
         "activityDays": 466,
-        "staleness": 0.638,
+        "staleness": 0.639,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -2482,7 +2483,7 @@
       },
       "scoreHistory": [
         3.6,
-        3.6,
+        3.7,
         3.7,
         3.7,
         3.7,
@@ -2564,7 +2565,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 19026,
+      "downloads": 19050,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 26187,
@@ -2591,7 +2592,6 @@
       },
       "scoreHistory": [
         0.2,
-        0.2,
         0.3,
         0.4,
         0,
@@ -2599,6 +2599,7 @@
         0.1,
         0.1,
         0.2,
+        0.3,
         0.3
       ],
       "scoreHistoryWeekly": [
@@ -2672,7 +2673,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 627,
+      "downloads": 634,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 1071,
@@ -2692,13 +2693,12 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.004,
-        "downloadsSub": 0.466,
+        "downloadsSub": 0.467,
         "starsSub": 0.27,
-        "popularity": 0.437,
+        "popularity": 0.438,
         "importance": 0.606
       },
       "scoreHistory": [
-        0.1,
         0.2,
         0.2,
         0.3,
@@ -2706,6 +2706,7 @@
         0,
         0.1,
         0.1,
+        0.2,
         0.2,
         0.2
       ],
@@ -2780,10 +2781,10 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 71606,
+      "downloads": 72637,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
-      "downloadsAllTime": 80561,
+      "downloadsAllTime": 82273,
       "downloadsAllTimeKnown": true,
       "published": true,
       "npmStatus": "published",
@@ -2800,13 +2801,12 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.004,
-        "downloadsSub": 0.809,
+        "downloadsSub": 0.81,
         "starsSub": 0.27,
-        "popularity": 0.728,
+        "popularity": 0.729,
         "importance": 0.81
       },
       "scoreHistory": [
-        0.2,
         0.3,
         0.3,
         0.4,
@@ -2815,6 +2815,7 @@
         0.1,
         0.1,
         0.2,
+        0.3,
         0.3
       ],
       "scoreHistoryWeekly": [
@@ -2893,7 +2894,7 @@
       "publishCount": 3,
       "prereleaseVersion": "1.0.0-beta.3",
       "prerelease": true,
-      "downloads": 436,
+      "downloads": 437,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 2711,
@@ -2903,7 +2904,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 2402,
+        "activityDays": 2403,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -2916,7 +2917,7 @@
         "downloadsSub": 0.44,
         "starsSub": 0.244,
         "popularity": 0.411,
-        "importance": 0.587
+        "importance": 0.588
       },
       "scoreHistory": [
         0,
@@ -3003,7 +3004,7 @@
       "publishCount": 3,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 91110,
+      "downloads": 91056,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 468526,
@@ -3013,7 +3014,7 @@
       "npmError": null,
       "score": 1.3,
       "breakdown": {
-        "activityDays": 131,
+        "activityDays": 132,
         "staleness": 0.18,
         "issuesSub": 0.282,
         "prsSub": 0,
@@ -3036,7 +3037,7 @@
         1.2,
         1.2,
         1.2,
-        1.2,
+        1.3,
         1.3,
         1.3
       ],
@@ -3117,7 +3118,7 @@
       "publishCount": 3,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1115,
+      "downloads": 1118,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 1760,
@@ -3125,7 +3126,7 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 0.2,
+      "score": 0.3,
       "breakdown": {
         "activityDays": 5,
         "staleness": 0.007,
@@ -3145,14 +3146,14 @@
       "scoreHistory": [
         0.2,
         0.2,
-        0.2,
         0.3,
         0,
         0,
         0.1,
         0.1,
         0.2,
-        0.2
+        0.2,
+        0.3
       ],
       "scoreHistoryWeekly": [
         22.7,
@@ -3173,7 +3174,7 @@
         0.1,
         0.2,
         0.3,
-        0.2
+        0.3
       ]
     },
     {
@@ -3225,7 +3226,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 6745,
+      "downloads": 6814,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 10809,
@@ -3245,14 +3246,13 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.004,
-        "downloadsSub": 0.638,
+        "downloadsSub": 0.639,
         "starsSub": 0.27,
-        "popularity": 0.583,
-        "importance": 0.708
+        "popularity": 0.584,
+        "importance": 0.709
       },
       "scoreHistory": [
         0.2,
-        0.2,
         0.3,
         0.3,
         0,
@@ -3260,6 +3260,7 @@
         0.1,
         0.1,
         0.2,
+        0.3,
         0.3
       ],
       "scoreHistoryWeekly": [
@@ -3374,13 +3375,13 @@
       "prereleaseVersion": null,
       "prerelease": false,
       "downloads": 1147333,
-      "downloadsKnown": true,
+      "downloadsKnown": false,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 4250363,
       "downloadsAllTimeKnown": true,
       "published": true,
-      "npmStatus": "published",
-      "npmError": null,
+      "npmStatus": "downloads-error",
+      "npmError": "downloads: Bad response for https://api.npmjs.org/downloads/point/2025-12-05:2026-12-05/%4011ty%2Feleventy-plugin-rss (429): Too Many Requests",
       "score": 0.2,
       "breakdown": {
         "activityDays": 5,
@@ -3400,13 +3401,13 @@
       },
       "scoreHistory": [
         0.4,
-        0.4,
         0.5,
         0.5,
         0,
         0,
         0.1,
         0.1,
+        0.2,
         0.2,
         0.2
       ],
@@ -3482,7 +3483,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 917,
+      "downloads": 952,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 894,
@@ -3490,7 +3491,7 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 0.2,
+      "score": 0.3,
       "breakdown": {
         "activityDays": 5,
         "staleness": 0.007,
@@ -3502,13 +3503,12 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.004,
-        "downloadsSub": 0.494,
+        "downloadsSub": 0.497,
         "starsSub": 0.27,
-        "popularity": 0.46,
-        "importance": 0.622
+        "popularity": 0.463,
+        "importance": 0.624
       },
       "scoreHistory": [
-        0.1,
         0.2,
         0.2,
         0.3,
@@ -3517,7 +3517,8 @@
         0.1,
         0.1,
         0.2,
-        0.2
+        0.2,
+        0.3
       ],
       "scoreHistoryWeekly": [
         0.3,
@@ -3525,7 +3526,7 @@
         0.1,
         0.2,
         0.3,
-        0.2
+        0.3
       ]
     },
     {
@@ -3617,7 +3618,7 @@
       "publishCount": 29,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1798947,
+      "downloads": 1805307,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 5678759,
@@ -3625,10 +3626,10 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 16,
+      "score": 16.1,
       "breakdown": {
         "activityDays": 368,
-        "staleness": 0.504,
+        "staleness": 0.505,
         "issuesSub": 0.486,
         "prsSub": 0.267,
         "backlogSeverity": 0.333,
@@ -3643,7 +3644,6 @@
         "importance": 0.956
       },
       "scoreHistory": [
-        15.6,
         15.7,
         15.7,
         15.8,
@@ -3652,7 +3652,8 @@
         15.9,
         15.9,
         16,
-        16
+        16,
+        16.1
       ],
       "scoreHistoryWeekly": [
         14,
@@ -3674,7 +3675,7 @@
         15.2,
         15.5,
         15.8,
-        16
+        16.1
       ]
     },
     {
@@ -3766,7 +3767,7 @@
       "publishCount": 27,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 126474,
+      "downloads": 126739,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 361079,
@@ -3776,7 +3777,7 @@
       "npmError": null,
       "score": 2.6,
       "breakdown": {
-        "activityDays": 47,
+        "activityDays": 48,
         "staleness": 0.065,
         "issuesSub": 0.282,
         "prsSub": 0.534,
@@ -3793,7 +3794,6 @@
       },
       "scoreHistory": [
         2.1,
-        2.1,
         2.2,
         2.2,
         2.3,
@@ -3801,6 +3801,7 @@
         2.4,
         2.4,
         2.5,
+        2.6,
         2.6
       ],
       "scoreHistoryWeekly": [
@@ -3915,7 +3916,7 @@
       "publishCount": 46,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 9083,
+      "downloads": 9202,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 55052,
@@ -3935,14 +3936,13 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.004,
-        "downloadsSub": 0.66,
+        "downloadsSub": 0.661,
         "starsSub": 0.27,
-        "popularity": 0.601,
+        "popularity": 0.602,
         "importance": 0.721
       },
       "scoreHistory": [
         0.2,
-        0.2,
         0.3,
         0.3,
         0,
@@ -3950,6 +3950,7 @@
         0.1,
         0.1,
         0.2,
+        0.3,
         0.3
       ],
       "scoreHistoryWeekly": [
@@ -4064,7 +4065,7 @@
       "publishCount": 26,
       "prereleaseVersion": "0.12.0-beta.8",
       "prerelease": true,
-      "downloads": 185368,
+      "downloads": 186202,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 415658,
@@ -4095,7 +4096,7 @@
         28.5,
         28.5,
         28.5,
-        28.5,
+        24.6,
         24.6,
         24.6,
         24.6,
@@ -4183,7 +4184,7 @@
       "publishCount": 4,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 24592,
+      "downloads": 24511,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 143690,
@@ -4193,7 +4194,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 2,
+        "activityDays": 3,
         "staleness": 0.003,
         "issuesSub": 0,
         "prsSub": 0,
@@ -4215,8 +4216,8 @@
         0,
         0,
         0,
-        0,
         31.3,
+        0,
         0,
         0
       ],
@@ -4332,10 +4333,10 @@
       "publishCount": 11,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 62868,
+      "downloads": 62909,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
-      "downloadsAllTime": 310682,
+      "downloadsAllTime": 311538,
       "downloadsAllTimeKnown": true,
       "published": true,
       "npmStatus": "published",
@@ -4343,7 +4344,7 @@
       "score": 3,
       "breakdown": {
         "activityDays": 368,
-        "staleness": 0.504,
+        "staleness": 0.505,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -4481,7 +4482,7 @@
       "publishCount": 17,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 9690563,
+      "downloads": 9778893,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 19219994,
@@ -4489,10 +4490,10 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 0.1,
+      "score": 0.2,
       "breakdown": {
-        "activityDays": 16,
-        "staleness": 0.022,
+        "activityDays": 17,
+        "staleness": 0.023,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -4516,7 +4517,7 @@
         0.1,
         0.1,
         0.1,
-        0.1
+        0.2
       ],
       "scoreHistoryWeekly": [
         7.5,
@@ -4537,7 +4538,7 @@
         0,
         0,
         0.1,
-        0.1
+        0.2
       ]
     },
     {
@@ -4594,7 +4595,7 @@
       "publishCount": 3,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 729,
+      "downloads": 740,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 842,
@@ -4605,7 +4606,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 22,
-        "staleness": 0.03,
+        "staleness": 0.031,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -4614,9 +4615,9 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.477,
+        "downloadsSub": 0.478,
         "starsSub": 0.244,
-        "popularity": 0.442,
+        "popularity": 0.443,
         "importance": 0.61
       },
       "scoreHistory": [
@@ -4743,17 +4744,17 @@
       "publishCount": 15,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 23417,
+      "downloads": 23589,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
-      "downloadsAllTime": 28778,
+      "downloadsAllTime": 32562,
       "downloadsAllTimeKnown": true,
       "published": true,
       "npmStatus": "published",
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 1,
+        "activityDays": 2,
         "staleness": 0.002,
         "issuesSub": 0.192,
         "prsSub": 0,
@@ -4763,10 +4764,10 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.728,
+        "downloadsSub": 0.729,
         "starsSub": 0.421,
-        "popularity": 0.682,
-        "importance": 0.777
+        "popularity": 0.683,
+        "importance": 0.778
       },
       "scoreHistory": [
         0.1,
@@ -4775,8 +4776,8 @@
         0.1,
         0.1,
         0.1,
-        0.1,
         0.2,
+        0,
         0,
         0
       ],
@@ -4819,7 +4820,7 @@
       "stars": 17,
       "openIssues": 2,
       "closedIssues": 2,
-      "openPRs": 1,
+      "openPRs": 2,
       "mergedPRs": 14,
       "closedPRs": 7,
       "openVulnerabilities": 0,
@@ -4872,7 +4873,7 @@
       "publishCount": 6,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 16796688,
+      "downloads": 17158903,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 16803459,
@@ -4880,18 +4881,18 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 0.7,
+      "score": 1,
       "breakdown": {
-        "activityDays": 32,
-        "staleness": 0.044,
+        "activityDays": 33,
+        "staleness": 0.045,
         "issuesSub": 0.192,
-        "prsSub": 0.169,
-        "backlogSeverity": 0.176,
-        "demand": 0.176,
-        "neglect": 0.008,
+        "prsSub": 0.267,
+        "backlogSeverity": 0.245,
+        "demand": 0.245,
+        "neglect": 0.011,
         "securitySub": 0,
         "security": 0,
-        "attention": 0.008,
+        "attention": 0.011,
         "downloadsSub": 1,
         "starsSub": 0.339,
         "popularity": 0.901,
@@ -4899,7 +4900,6 @@
       },
       "scoreHistory": [
         0.5,
-        0.5,
         0.6,
         0.6,
         0.6,
@@ -4907,7 +4907,8 @@
         0.6,
         0.7,
         0.7,
-        0.7
+        0.7,
+        1
       ],
       "scoreHistoryWeekly": [
         0.3,
@@ -4929,7 +4930,7 @@
         0.3,
         0.4,
         0.6,
-        0.7
+        1
       ]
     },
     {
@@ -5021,7 +5022,7 @@
       "publishCount": 12,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 8259,
+      "downloads": 8281,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 11846,
@@ -5043,7 +5044,7 @@
         "attention": 0,
         "downloadsSub": 0.653,
         "starsSub": 0.49,
-        "popularity": 0.628,
+        "popularity": 0.629,
         "importance": 0.74
       },
       "scoreHistory": [
@@ -5170,7 +5171,7 @@
       "publishCount": 40,
       "prereleaseVersion": "3.0.0-beta.13",
       "prerelease": true,
-      "downloads": 11276,
+      "downloads": 11358,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 17553,
@@ -5180,27 +5181,27 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 4,
+        "activityDays": 5,
         "staleness": 0.006,
         "issuesSub": 0.282,
         "prsSub": 0,
         "backlogSeverity": 0.085,
         "demand": 0.085,
-        "neglect": 0,
+        "neglect": 0.001,
         "securitySub": 0,
         "security": 0,
-        "attention": 0,
-        "downloadsSub": 0.675,
+        "attention": 0.001,
+        "downloadsSub": 0.676,
         "starsSub": 0.567,
-        "popularity": 0.659,
-        "importance": 0.761
+        "popularity": 0.66,
+        "importance": 0.762
       },
       "scoreHistory": [
-        0,
         0.1,
         0.1,
         0.1,
         0.2,
+        0,
         0,
         0,
         0,
@@ -5319,7 +5320,7 @@
       "publishCount": 20,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 163244,
+      "downloads": 163649,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 249261,
@@ -5329,7 +5330,7 @@
       "npmError": null,
       "score": 0.2,
       "breakdown": {
-        "activityDays": 4,
+        "activityDays": 5,
         "staleness": 0.006,
         "issuesSub": 0.403,
         "prsSub": 0.267,
@@ -5346,7 +5347,6 @@
       },
       "scoreHistory": [
         0.1,
-        0.1,
         0.2,
         0.2,
         0.2,
@@ -5354,6 +5354,7 @@
         0,
         0.1,
         0.1,
+        0.2,
         0.2
       ],
       "scoreHistoryWeekly": [
@@ -5428,7 +5429,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 7723638,
+      "downloads": 7783885,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 13562843,
@@ -5436,10 +5437,10 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 0.1,
+      "score": 0.2,
       "breakdown": {
-        "activityDays": 16,
-        "staleness": 0.022,
+        "activityDays": 17,
+        "staleness": 0.023,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -5463,7 +5464,7 @@
         0.1,
         0.1,
         0.1,
-        0.1
+        0.2
       ],
       "scoreHistoryWeekly": [
         20.1,
@@ -5485,7 +5486,7 @@
         0,
         0,
         0.1,
-        0.1
+        0.2
       ]
     },
     {
@@ -5588,7 +5589,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 353,
-        "staleness": 0.483,
+        "staleness": 0.484,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -5686,7 +5687,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 56534,
+      "downloads": 57496,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 51957,
@@ -5696,8 +5697,8 @@
       "npmError": null,
       "score": 0.1,
       "breakdown": {
-        "activityDays": 16,
-        "staleness": 0.022,
+        "activityDays": 17,
+        "staleness": 0.023,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -5706,10 +5707,10 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.002,
-        "downloadsSub": 0.792,
+        "downloadsSub": 0.793,
         "starsSub": 0.301,
-        "popularity": 0.718,
-        "importance": 0.803
+        "popularity": 0.719,
+        "importance": 0.804
       },
       "scoreHistory": [
         0.1,
@@ -5810,17 +5811,17 @@
       "prereleaseVersion": "4.0.0-alpha.4",
       "prerelease": true,
       "downloads": 482453,
-      "downloadsKnown": true,
+      "downloadsKnown": false,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 463121,
       "downloadsAllTimeKnown": true,
       "published": true,
-      "npmStatus": "published",
-      "npmError": null,
+      "npmStatus": "downloads-error",
+      "npmError": "downloads: Bad response for https://api.npmjs.org/downloads/point/2025-12-05:2026-12-05/%4011ty%2Fnunjucks (429): Too Many Requests",
       "score": 0.9,
       "breakdown": {
-        "activityDays": 16,
-        "staleness": 0.022,
+        "activityDays": 17,
+        "staleness": 0.023,
         "issuesSub": 0.435,
         "prsSub": 0.436,
         "backlogSeverity": 0.436,
@@ -5836,7 +5837,6 @@
       },
       "scoreHistory": [
         0.4,
-        0.4,
         0.5,
         0.6,
         0.6,
@@ -5844,6 +5844,7 @@
         0.7,
         0.7,
         0.8,
+        0.9,
         0.9
       ],
       "scoreHistoryWeekly": [
@@ -5958,7 +5959,7 @@
       "publishCount": 12,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 20230,
+      "downloads": 20462,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 23053,
@@ -5966,7 +5967,7 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 3,
+      "score": 3.1,
       "breakdown": {
         "activityDays": 109,
         "staleness": 0.149,
@@ -5980,20 +5981,20 @@
         "attention": 0.041,
         "downloadsSub": 0.718,
         "starsSub": 0.189,
-        "popularity": 0.638,
+        "popularity": 0.639,
         "importance": 0.747
       },
       "scoreHistory": [
         2.8,
         2.8,
-        2.8,
         2.9,
         2.9,
         2.9,
         3,
         3,
         3,
-        3
+        3,
+        3.1
       ],
       "scoreHistoryWeekly": [
         0.2,
@@ -6015,7 +6016,7 @@
         2.5,
         2.7,
         2.9,
-        3
+        3.1
       ]
     },
     {
@@ -6097,7 +6098,7 @@
       "publishCount": 8,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 62081,
+      "downloads": 62985,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 68968,
@@ -6108,7 +6109,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 368,
-        "staleness": 0.504,
+        "staleness": 0.505,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -6117,10 +6118,10 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.799,
+        "downloadsSub": 0.8,
         "starsSub": 0.43,
         "popularity": 0.744,
-        "importance": 0.82
+        "importance": 0.821
       },
       "scoreHistory": [
         0,
@@ -6201,7 +6202,7 @@
       "publishCount": 1,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 2366,
+      "downloads": 2791,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 1333,
@@ -6211,8 +6212,8 @@
       "npmError": null,
       "score": 0.1,
       "breakdown": {
-        "activityDays": 16,
-        "staleness": 0.022,
+        "activityDays": 17,
+        "staleness": 0.023,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -6221,13 +6222,13 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.002,
-        "downloadsSub": 0.562,
+        "downloadsSub": 0.574,
         "starsSub": 0.301,
-        "popularity": 0.523,
-        "importance": 0.666
+        "popularity": 0.533,
+        "importance": 0.673
       },
       "scoreHistory": [
-        0,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -6293,7 +6294,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 3119,
+      "downloads": 3571,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 1501,
@@ -6303,8 +6304,8 @@
       "npmError": null,
       "score": 0.1,
       "breakdown": {
-        "activityDays": 16,
-        "staleness": 0.022,
+        "activityDays": 17,
+        "staleness": 0.023,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -6313,13 +6314,13 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.002,
-        "downloadsSub": 0.582,
+        "downloadsSub": 0.592,
         "starsSub": 0.301,
-        "popularity": 0.54,
-        "importance": 0.678
+        "popularity": 0.549,
+        "importance": 0.684
       },
       "scoreHistory": [
-        0,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -6400,7 +6401,7 @@
       "publishCount": 5,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 6789254,
+      "downloads": 6848380,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 8530377,
@@ -6408,10 +6409,10 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 0.1,
+      "score": 0.2,
       "breakdown": {
-        "activityDays": 16,
-        "staleness": 0.022,
+        "activityDays": 17,
+        "staleness": 0.023,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -6435,7 +6436,7 @@
         0.1,
         0.1,
         0.1,
-        0.1
+        0.2
       ],
       "scoreHistoryWeekly": [
         3.3,
@@ -6457,7 +6458,7 @@
         0,
         0,
         0.1,
-        0.1
+        0.2
       ]
     },
     {
@@ -6549,7 +6550,7 @@
       "publishCount": 12,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 6785452,
+      "downloads": 6801936,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 8310681,
@@ -6559,7 +6560,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 1,
+        "activityDays": 2,
         "staleness": 0.002,
         "issuesSub": 0,
         "prsSub": 0.169,
@@ -6575,10 +6576,10 @@
         "importance": 0.904
       },
       "scoreHistory": [
-        0.1,
         0,
         0,
         0.1,
+        0,
         0,
         0,
         0,
@@ -6796,7 +6797,7 @@
       "publishCount": 39,
       "prereleaseVersion": "0.12.0-beta.5",
       "prerelease": true,
-      "downloads": 193417,
+      "downloads": 193650,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 443290,
@@ -6827,7 +6828,7 @@
         30.6,
         30.6,
         30.6,
-        30.6,
+        20.9,
         20.9,
         20.9,
         20.9,
@@ -6872,7 +6873,7 @@
       "stars": 548,
       "openIssues": 72,
       "closedIssues": 284,
-      "openPRs": 45,
+      "openPRs": 48,
       "mergedPRs": 1435,
       "closedPRs": 170,
       "openVulnerabilities": null,
@@ -6902,25 +6903,24 @@
       "published": false,
       "npmStatus": "unpublished",
       "npmError": null,
-      "score": 0,
+      "score": 0.1,
       "breakdown": {
         "activityDays": 1,
-        "staleness": 0.001,
+        "staleness": 0.002,
         "issuesSub": 0.752,
-        "prsSub": 0.931,
-        "backlogSeverity": 0.877,
-        "demand": 0.877,
-        "neglect": 0.001,
+        "prsSub": 0.947,
+        "backlogSeverity": 0.888,
+        "demand": 0.888,
+        "neglect": 0.002,
         "securitySub": 0,
         "security": 0,
-        "attention": 0.001,
+        "attention": 0.002,
         "downloadsSub": 0,
         "starsSub": 0.741,
         "popularity": 0.111,
         "importance": 0.378
       },
       "scoreHistory": [
-        0.1,
         0.1,
         0.2,
         0.2,
@@ -6929,7 +6929,8 @@
         0.4,
         0,
         0,
-        0
+        0,
+        0.1
       ],
       "scoreHistoryWeekly": [
         0.1,
@@ -6951,7 +6952,7 @@
         0,
         0.1,
         0.2,
-        0
+        0.1
       ]
     },
     {
@@ -7033,7 +7034,7 @@
       "publishCount": 8,
       "prereleaseVersion": "4.0.0-alpha.12",
       "prerelease": true,
-      "downloads": 10163,
+      "downloads": 10383,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 6931,
@@ -7041,9 +7042,9 @@
       "published": true,
       "npmStatus": "published",
       "npmError": null,
-      "score": 0,
+      "score": 0.1,
       "breakdown": {
-        "activityDays": 1,
+        "activityDays": 2,
         "staleness": 0.002,
         "issuesSub": 0.475,
         "prsSub": 0.267,
@@ -7053,13 +7054,12 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.001,
-        "downloadsSub": 0.668,
+        "downloadsSub": 0.669,
         "starsSub": 1,
-        "popularity": 0.718,
-        "importance": 0.802
+        "popularity": 0.719,
+        "importance": 0.803
       },
       "scoreHistory": [
-        0.2,
         0,
         0.1,
         0.1,
@@ -7068,7 +7068,8 @@
         0.1,
         0,
         0,
-        0
+        0,
+        0.1
       ],
       "scoreHistoryWeekly": [
         0.5,
@@ -7089,7 +7090,7 @@
         0.1,
         0.1,
         0.1,
-        0
+        0.1
       ]
     },
     {
@@ -7162,7 +7163,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 90,
-        "staleness": 0.123,
+        "staleness": 0.124,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -7300,7 +7301,7 @@
       "publishCount": 22,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 80186,
+      "downloads": 80833,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 82642,
@@ -7310,7 +7311,7 @@
       "npmError": null,
       "score": 0.2,
       "breakdown": {
-        "activityDays": 23,
+        "activityDays": 24,
         "staleness": 0.032,
         "issuesSub": 0.243,
         "prsSub": 0,
@@ -7320,7 +7321,7 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.002,
-        "downloadsSub": 0.817,
+        "downloadsSub": 0.818,
         "starsSub": 0.66,
         "popularity": 0.794,
         "importance": 0.856
@@ -7329,7 +7330,7 @@
         0.1,
         0.1,
         0.1,
-        0.1,
+        0.2,
         0.2,
         0.2,
         0.2,
@@ -7439,7 +7440,7 @@
       "publishCount": 8,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1395,
+      "downloads": 1405,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 5866,
@@ -7449,8 +7450,8 @@
       "npmError": null,
       "score": 0.5,
       "breakdown": {
-        "activityDays": 30,
-        "staleness": 0.041,
+        "activityDays": 31,
+        "staleness": 0.042,
         "issuesSub": 0.192,
         "prsSub": 0.169,
         "backlogSeverity": 0.176,
@@ -7459,13 +7460,12 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.007,
-        "downloadsSub": 0.524,
+        "downloadsSub": 0.525,
         "starsSub": 0.572,
-        "popularity": 0.531,
+        "popularity": 0.532,
         "importance": 0.672
       },
       "scoreHistory": [
-        0.3,
         0.4,
         0.4,
         0.4,
@@ -7473,6 +7473,7 @@
         0.4,
         0.4,
         0.4,
+        0.5,
         0.5,
         0.5
       ],
@@ -7563,7 +7564,7 @@
       "publishCount": 5,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 64746,
+      "downloads": 64734,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 132944,
@@ -7574,7 +7575,7 @@
       "score": 0.8,
       "breakdown": {
         "activityDays": 90,
-        "staleness": 0.123,
+        "staleness": 0.124,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -7596,7 +7597,7 @@
         0.7,
         0.7,
         0.7,
-        0.7,
+        0.8,
         0.8,
         0.8
       ],
@@ -7671,8 +7672,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 36,
-        "staleness": 0.049,
+        "activityDays": 37,
+        "staleness": 0.05,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -7809,7 +7810,7 @@
       "publishCount": 10,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 2135,
+      "downloads": 2158,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 2065,
@@ -7819,8 +7820,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 16,
-        "staleness": 0.022,
+        "activityDays": 17,
+        "staleness": 0.023,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -7829,10 +7830,10 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.555,
+        "downloadsSub": 0.556,
         "starsSub": 0,
         "popularity": 0.472,
-        "importance": 0.63
+        "importance": 0.631
       },
       "scoreHistory": [
         0,
@@ -7958,7 +7959,7 @@
       "publishCount": 15,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 10157,
+      "downloads": 10181,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 23246,
@@ -7968,8 +7969,8 @@
       "npmError": null,
       "score": 0.4,
       "breakdown": {
-        "activityDays": 30,
-        "staleness": 0.041,
+        "activityDays": 31,
+        "staleness": 0.042,
         "issuesSub": 0,
         "prsSub": 0.169,
         "backlogSeverity": 0.118,
@@ -7981,7 +7982,7 @@
         "downloadsSub": 0.668,
         "starsSub": 0.535,
         "popularity": 0.648,
-        "importance": 0.753
+        "importance": 0.754
       },
       "scoreHistory": [
         0.3,
@@ -7991,7 +7992,7 @@
         0.3,
         0.3,
         0.3,
-        0.3,
+        0.4,
         0.4,
         0.4
       ],
@@ -8082,7 +8083,7 @@
       "publishCount": 5,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1875,
+      "downloads": 1871,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 4805,
@@ -8092,7 +8093,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 1121,
+        "activityDays": 1122,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -8102,7 +8103,7 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.546,
+        "downloadsSub": 0.545,
         "starsSub": 0.481,
         "popularity": 0.536,
         "importance": 0.675
@@ -8226,7 +8227,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 925,
+        "activityDays": 926,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -8350,7 +8351,7 @@
       "publishCount": 7,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 58875,
+      "downloads": 59044,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 101754,
@@ -8361,7 +8362,7 @@
       "score": 0.1,
       "breakdown": {
         "activityDays": 29,
-        "staleness": 0.039,
+        "staleness": 0.04,
         "issuesSub": 0.121,
         "prsSub": 0,
         "backlogSeverity": 0.036,
@@ -8373,7 +8374,7 @@
         "downloadsSub": 0.795,
         "starsSub": 0.442,
         "popularity": 0.742,
-        "importance": 0.819
+        "importance": 0.82
       },
       "scoreHistory": [
         0.1,
@@ -8489,7 +8490,7 @@
       "publishCount": 8,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1409,
+      "downloads": 1410,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 2177,
@@ -8499,8 +8500,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 92,
-        "staleness": 0.126,
+        "activityDays": 93,
+        "staleness": 0.127,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -8593,7 +8594,7 @@
       "publishCount": 1,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 296,
+      "downloads": 298,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 287,
@@ -8613,7 +8614,7 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.412,
+        "downloadsSub": 0.413,
         "starsSub": 0.228,
         "popularity": 0.385,
         "importance": 0.569
@@ -8693,8 +8694,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 351,
-        "staleness": 0.481,
+        "activityDays": 352,
+        "staleness": 0.482,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -8801,7 +8802,7 @@
       "publishCount": 4,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 2067,
+      "downloads": 2063,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 3565,
@@ -8812,7 +8813,7 @@
       "score": 0.6,
       "breakdown": {
         "activityDays": 89,
-        "staleness": 0.122,
+        "staleness": 0.123,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -8821,10 +8822,10 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.009,
-        "downloadsSub": 0.553,
+        "downloadsSub": 0.552,
         "starsSub": 0.597,
         "popularity": 0.559,
-        "importance": 0.692
+        "importance": 0.691
       },
       "scoreHistory": [
         0.6,
@@ -8886,7 +8887,7 @@
       "productionDependencies": null,
       "transitiveDependencies": null,
       "repoCreatedAt": "2026-10-23T22:15:24Z",
-      "pushedAt": "2026-12-05T08:00:53Z",
+      "pushedAt": "2026-12-05T20:41:22Z",
       "lastPublish": null,
       "lastPublishVersion": null,
       "recentPublishes": [],
@@ -8909,7 +8910,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 1,
+        "activityDays": 0,
         "staleness": 0.001,
         "issuesSub": 0,
         "prsSub": 0,
@@ -9024,7 +9025,7 @@
       "publishCount": 8,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 28961,
+      "downloads": 29009,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 55605,
@@ -9034,8 +9035,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 360,
-        "staleness": 0.493,
+        "activityDays": 361,
+        "staleness": 0.494,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -9046,7 +9047,7 @@
         "attention": 0,
         "downloadsSub": 0.744,
         "starsSub": 0.189,
-        "popularity": 0.66,
+        "popularity": 0.661,
         "importance": 0.762
       },
       "scoreHistory": [
@@ -9143,7 +9144,7 @@
       "publishCount": 4,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 3403,
+      "downloads": 3407,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 8433,
@@ -9153,7 +9154,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 1095,
+        "activityDays": 1096,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -9252,7 +9253,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 223,
+      "downloads": 224,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 627,
@@ -9262,8 +9263,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 86,
-        "staleness": 0.118,
+        "activityDays": 87,
+        "staleness": 0.119,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -9412,7 +9413,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 89,
-        "staleness": 0.122,
+        "staleness": 0.123,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -9550,7 +9551,7 @@
       "publishCount": 11,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 13029,
+      "downloads": 13022,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 35340,
@@ -9560,8 +9561,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 32,
-        "staleness": 0.044,
+        "activityDays": 33,
+        "staleness": 0.045,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -9669,7 +9670,7 @@
       "publishCount": 4,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 11358,
+      "downloads": 11353,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 30792,
@@ -9679,7 +9680,7 @@
       "npmError": null,
       "score": 0.8,
       "breakdown": {
-        "activityDays": 88,
+        "activityDays": 89,
         "staleness": 0.121,
         "issuesSub": 0.282,
         "prsSub": 0,
@@ -9700,7 +9701,7 @@
         0.7,
         0.7,
         0.7,
-        0.7,
+        0.8,
         0.8,
         0.8,
         0.8,
@@ -9818,7 +9819,7 @@
       "publishCount": 10,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 2748,
+      "downloads": 2761,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 2655,
@@ -9828,7 +9829,7 @@
       "npmError": null,
       "score": 0.4,
       "breakdown": {
-        "activityDays": 79,
+        "activityDays": 80,
         "staleness": 0.109,
         "issuesSub": 0.192,
         "prsSub": 0,
@@ -9838,9 +9839,9 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.006,
-        "downloadsSub": 0.573,
+        "downloadsSub": 0.574,
         "starsSub": 0.301,
-        "popularity": 0.532,
+        "popularity": 0.533,
         "importance": 0.673
       },
       "scoreHistory": [
@@ -9944,7 +9945,7 @@
       "publishCount": 7,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 53448,
+      "downloads": 51212,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 265148,
@@ -9954,8 +9955,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 37,
-        "staleness": 0.051,
+        "activityDays": 38,
+        "staleness": 0.052,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -9964,10 +9965,10 @@
         "securitySub": 0.289,
         "security": 0.145,
         "attention": 0,
-        "downloadsSub": 0.788,
+        "downloadsSub": 0.785,
         "starsSub": 0.497,
-        "popularity": 0.744,
-        "importance": 0.821
+        "popularity": 0.742,
+        "importance": 0.819
       },
       "scoreHistory": [
         0,
@@ -10093,18 +10094,18 @@
       "publishCount": 21,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1585,
+      "downloads": 1583,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
-      "downloadsAllTime": 4946,
+      "downloadsAllTime": 4948,
       "downloadsAllTimeKnown": true,
       "published": true,
       "npmStatus": "published",
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 380,
-        "staleness": 0.521,
+        "activityDays": 381,
+        "staleness": 0.522,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -10116,7 +10117,7 @@
         "downloadsSub": 0.533,
         "starsSub": 0.43,
         "popularity": 0.518,
-        "importance": 0.663
+        "importance": 0.662
       },
       "scoreHistory": [
         0,
@@ -10222,7 +10223,7 @@
       "publishCount": 6,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1790,
+      "downloads": 1811,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 1724,
@@ -10233,7 +10234,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 25,
-        "staleness": 0.034,
+        "staleness": 0.035,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -10242,7 +10243,7 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.542,
+        "downloadsSub": 0.543,
         "starsSub": 0.352,
         "popularity": 0.514,
         "importance": 0.66
@@ -10363,7 +10364,7 @@
       "publishCount": 10,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 68665,
+      "downloads": 68700,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 101236,
@@ -10374,7 +10375,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 32,
-        "staleness": 0.044,
+        "staleness": 0.045,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -10487,7 +10488,7 @@
       "publishCount": 5,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 344,
+      "downloads": 345,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 1172,
@@ -10498,7 +10499,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 134,
-        "staleness": 0.183,
+        "staleness": 0.184,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -10509,7 +10510,7 @@
         "attention": 0,
         "downloadsSub": 0.423,
         "starsSub": 0.339,
-        "popularity": 0.41,
+        "popularity": 0.411,
         "importance": 0.587
       },
       "scoreHistory": [
@@ -10626,7 +10627,7 @@
       "publishCount": 8,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 452,
+      "downloads": 453,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 2918,
@@ -10636,7 +10637,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 2025,
+        "activityDays": 2026,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -10649,7 +10650,7 @@
         "downloadsSub": 0.443,
         "starsSub": 0.505,
         "popularity": 0.452,
-        "importance": 0.616
+        "importance": 0.617
       },
       "scoreHistory": [
         0,
@@ -10735,7 +10736,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 219,
+      "downloads": 220,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 486,
@@ -10745,7 +10746,7 @@
       "npmError": null,
       "score": 2,
       "breakdown": {
-        "activityDays": 1102,
+        "activityDays": 1103,
         "staleness": 1,
         "issuesSub": 0.121,
         "prsSub": 0,
@@ -10755,9 +10756,9 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0.036,
-        "downloadsSub": 0.39,
+        "downloadsSub": 0.391,
         "starsSub": 0.27,
-        "popularity": 0.372,
+        "popularity": 0.373,
         "importance": 0.561
       },
       "scoreHistory": [
@@ -10854,7 +10855,7 @@
       "publishCount": 4,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1041,
+      "downloads": 1038,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 5354,
@@ -10876,7 +10877,7 @@
         "attention": 0.036,
         "downloadsSub": 0.503,
         "starsSub": 0.387,
-        "popularity": 0.486,
+        "popularity": 0.485,
         "importance": 0.64
       },
       "scoreHistory": [
@@ -11140,7 +11141,7 @@
       "publishCount": 5,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1938,
+      "downloads": 1933,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 4783,
@@ -11150,7 +11151,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 1584,
+        "activityDays": 1585,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -11162,7 +11163,7 @@
         "attention": 0,
         "downloadsSub": 0.548,
         "starsSub": 0.333,
-        "popularity": 0.516,
+        "popularity": 0.515,
         "importance": 0.661
       },
       "scoreHistory": [
@@ -11289,7 +11290,7 @@
       "publishCount": 11,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 689,
+      "downloads": 691,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 3813,
@@ -11404,7 +11405,7 @@
       "publishCount": 4,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 4233,
+      "downloads": 4177,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 243670,
@@ -11415,7 +11416,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 547,
-        "staleness": 0.749,
+        "staleness": 0.75,
         "issuesSub": 0.602,
         "prsSub": 0.392,
         "backlogSeverity": 0.455,
@@ -11424,9 +11425,9 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.604,
+        "downloadsSub": 0.603,
         "starsSub": 0.796,
-        "popularity": 0.633,
+        "popularity": 0.632,
         "importance": 0.743
       },
       "scoreHistory": [
@@ -11529,7 +11530,7 @@
       "publishCount": 6,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1095,
+      "downloads": 1094,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 3973,
@@ -11539,7 +11540,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 3454,
+        "activityDays": 3455,
         "staleness": 1,
         "issuesSub": 0.121,
         "prsSub": 0,
@@ -11552,7 +11553,7 @@
         "downloadsSub": 0.507,
         "starsSub": 0.163,
         "popularity": 0.455,
-        "importance": 0.619
+        "importance": 0.618
       },
       "scoreHistory": [
         0,
@@ -11634,7 +11635,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 12,
-        "staleness": 0.016,
+        "staleness": 0.017,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -11850,7 +11851,7 @@
       "publishCount": 11,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 24674,
+      "downloads": 24701,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 111867,
@@ -11860,8 +11861,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 381,
-        "staleness": 0.522,
+        "activityDays": 382,
+        "staleness": 0.523,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -11958,7 +11959,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 850,
+        "activityDays": 851,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -12143,7 +12144,7 @@
       "score": 0.1,
       "breakdown": {
         "activityDays": 22,
-        "staleness": 0.03,
+        "staleness": 0.031,
         "issuesSub": 0.243,
         "prsSub": 0,
         "backlogSeverity": 0.073,
@@ -12159,7 +12160,7 @@
       },
       "scoreHistory": [
         0,
-        0,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -12234,8 +12235,8 @@
       "npmError": null,
       "score": 0.1,
       "breakdown": {
-        "activityDays": 18,
-        "staleness": 0.025,
+        "activityDays": 19,
+        "staleness": 0.026,
         "issuesSub": 0.282,
         "prsSub": 0,
         "backlogSeverity": 0.085,
@@ -12252,7 +12253,7 @@
       "scoreHistory": [
         0,
         0,
-        0,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -12326,7 +12327,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 850,
+        "activityDays": 851,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -12418,7 +12419,7 @@
       "npmError": null,
       "score": 0.1,
       "breakdown": {
-        "activityDays": 4,
+        "activityDays": 5,
         "staleness": 0.006,
         "issuesSub": 0.506,
         "prsSub": 0.169,
@@ -12439,10 +12440,10 @@
         0.3,
         0.3,
         0.3,
-        0.3,
         0,
         0,
         0,
+        0.1,
         0.1
       ],
       "scoreHistoryWeekly": [
@@ -12651,7 +12652,7 @@
       "publishCount": 10,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 6781218,
+      "downloads": 6798208,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 9021035,
@@ -12661,8 +12662,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 30,
-        "staleness": 0.041,
+        "activityDays": 31,
+        "staleness": 0.042,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -12759,13 +12760,13 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 458,
+        "activityDays": 459,
         "staleness": 0.628,
         "issuesSub": 0,
         "prsSub": 0.267,
         "backlogSeverity": 0.187,
         "demand": 0.187,
-        "neglect": 0.117,
+        "neglect": 0.118,
         "securitySub": 0,
         "security": 0,
         "attention": 0,
@@ -12852,7 +12853,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 610,
+      "downloads": 601,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 4977,
@@ -12872,10 +12873,10 @@
         "securitySub": 0.289,
         "security": 0.145,
         "attention": 0,
-        "downloadsSub": 0.464,
+        "downloadsSub": 0.463,
         "starsSub": 0.282,
-        "popularity": 0.437,
-        "importance": 0.606
+        "popularity": 0.436,
+        "importance": 0.605
       },
       "scoreHistory": [
         0,
@@ -12992,7 +12993,7 @@
       "publishCount": 9,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 364536,
+      "downloads": 364478,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 1102545,
@@ -13176,7 +13177,7 @@
       "publishCount": 1,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 314,
+      "downloads": 315,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 1328,
@@ -13186,7 +13187,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 4249,
+        "activityDays": 4250,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -13196,7 +13197,7 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.416,
+        "downloadsSub": 0.417,
         "starsSub": 0.228,
         "popularity": 0.388,
         "importance": 0.572
@@ -13322,7 +13323,7 @@
       "publishCount": 12,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 86784,
+      "downloads": 87206,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 98025,
@@ -13332,8 +13333,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 30,
-        "staleness": 0.041,
+        "activityDays": 31,
+        "staleness": 0.042,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -13471,7 +13472,7 @@
       "publishCount": 10,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 956,
+      "downloads": 961,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 5166,
@@ -13482,7 +13483,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 131,
-        "staleness": 0.179,
+        "staleness": 0.18,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -13493,7 +13494,7 @@
         "attention": 0,
         "downloadsSub": 0.497,
         "starsSub": 0.421,
-        "popularity": 0.485,
+        "popularity": 0.486,
         "importance": 0.64
       },
       "scoreHistory": [
@@ -13556,7 +13557,7 @@
       "productionDependencies": null,
       "transitiveDependencies": null,
       "repoCreatedAt": "2026-07-26T00:25:27Z",
-      "pushedAt": "2026-12-05T07:21:32Z",
+      "pushedAt": "2026-12-05T20:18:11Z",
       "lastPublish": null,
       "lastPublishVersion": null,
       "recentPublishes": [],
@@ -13579,7 +13580,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 1,
+        "activityDays": 0,
         "staleness": 0.001,
         "issuesSub": 0,
         "prsSub": 0,
@@ -13712,7 +13713,7 @@
       "publishCount": 17,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 6901425,
+      "downloads": 6918303,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 9347501,
@@ -13743,7 +13744,7 @@
         4.3,
         4.3,
         4.3,
-        4.3,
+        4.4,
         4.4,
         4.4,
         4.4,
@@ -13861,7 +13862,7 @@
       "publishCount": 53,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 20281,
+      "downloads": 20200,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 189294,
@@ -13872,7 +13873,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 104,
-        "staleness": 0.142,
+        "staleness": 0.143,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -13970,7 +13971,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 150,
+      "downloads": 151,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 527,
@@ -13980,8 +13981,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 118,
-        "staleness": 0.162,
+        "activityDays": 119,
+        "staleness": 0.163,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -13990,9 +13991,9 @@
         "securitySub": 1,
         "security": 0.5,
         "attention": 0,
-        "downloadsSub": 0.363,
+        "downloadsSub": 0.364,
         "starsSub": 0.411,
-        "popularity": 0.37,
+        "popularity": 0.371,
         "importance": 0.559
       },
       "scoreHistory": [
@@ -14192,7 +14193,7 @@
       "publishCount": 5,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 6618,
+      "downloads": 6614,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 97197,
@@ -14297,7 +14298,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 1972,
+        "activityDays": 1973,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -14390,7 +14391,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 134,
-        "staleness": 0.183,
+        "staleness": 0.184,
         "issuesSub": 0.121,
         "prsSub": 0,
         "backlogSeverity": 0.036,
@@ -14620,7 +14621,7 @@
       "publishCount": 13,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 22320,
+      "downloads": 22227,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 193186,
@@ -14630,8 +14631,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 94,
-        "staleness": 0.129,
+        "activityDays": 95,
+        "staleness": 0.13,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -14640,7 +14641,7 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.725,
+        "downloadsSub": 0.724,
         "starsSub": 0.45,
         "popularity": 0.683,
         "importance": 0.778
@@ -14705,7 +14706,7 @@
       "productionDependencies": null,
       "transitiveDependencies": null,
       "repoCreatedAt": "2026-08-20T15:11:16Z",
-      "pushedAt": "2026-12-05T12:26:04Z",
+      "pushedAt": "2026-12-06T02:45:13Z",
       "lastPublish": null,
       "lastPublishVersion": null,
       "recentPublishes": [],
@@ -14798,7 +14799,7 @@
       "productionDependencies": 0,
       "transitiveDependencies": 0,
       "repoCreatedAt": "2026-08-20T15:11:16Z",
-      "pushedAt": "2026-12-05T12:26:04Z",
+      "pushedAt": "2026-12-06T02:45:13Z",
       "lastPublish": "2026-09-21T16:43:49.140Z",
       "lastPublishVersion": "1.1.0",
       "recentPublishes": [
@@ -14822,7 +14823,7 @@
       "publishCount": 2,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 887,
+      "downloads": 903,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 862,
@@ -14842,10 +14843,10 @@
         "securitySub": 0,
         "security": 0,
         "attention": 0,
-        "downloadsSub": 0.491,
+        "downloadsSub": 0.493,
         "starsSub": 0.414,
-        "popularity": 0.48,
-        "importance": 0.636
+        "popularity": 0.481,
+        "importance": 0.637
       },
       "scoreHistory": [
         0,
@@ -14960,7 +14961,7 @@
       "publishCount": 9,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1033,
+      "downloads": 1026,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 17569,
@@ -14983,7 +14984,7 @@
         "downloadsSub": 0.502,
         "starsSub": 0.189,
         "popularity": 0.455,
-        "importance": 0.619
+        "importance": 0.618
       },
       "scoreHistory": [
         0,
@@ -15156,7 +15157,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 69,
+        "activityDays": 70,
         "staleness": 0.095,
         "issuesSub": 0,
         "prsSub": 0,
@@ -15248,8 +15249,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 73,
-        "staleness": 0.1,
+        "activityDays": 74,
+        "staleness": 0.101,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -15341,7 +15342,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 12,
-        "staleness": 0.016,
+        "staleness": 0.017,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -15467,7 +15468,7 @@
       "publishCount": 18,
       "prereleaseVersion": null,
       "prerelease": false,
-      "downloads": 1709,
+      "downloads": 1708,
       "downloadsKnown": true,
       "downloadsPeriod": "last-year",
       "downloadsAllTime": 4325,
@@ -15478,7 +15479,7 @@
       "score": 0.5,
       "breakdown": {
         "activityDays": 47,
-        "staleness": 0.064,
+        "staleness": 0.065,
         "issuesSub": 0,
         "prsSub": 0.169,
         "backlogSeverity": 0.118,
@@ -15498,7 +15499,7 @@
         0.4,
         0.4,
         0.4,
-        0.4,
+        0.5,
         0.5,
         0.5,
         0.5,
@@ -15575,8 +15576,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 81,
-        "staleness": 0.111,
+        "activityDays": 82,
+        "staleness": 0.112,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -15644,7 +15645,7 @@
       "productionDependencies": null,
       "transitiveDependencies": null,
       "repoCreatedAt": "2013-02-26T04:56:49Z",
-      "pushedAt": "2026-12-05T02:30:05Z",
+      "pushedAt": "2026-12-06T02:24:32Z",
       "lastPublish": null,
       "lastPublishVersion": null,
       "recentPublishes": [],
@@ -15667,8 +15668,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 1,
-        "staleness": 0.001,
+        "activityDays": 0,
+        "staleness": 0,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -15836,7 +15837,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 117,
-        "staleness": 0.16,
+        "staleness": 0.161,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -15905,8 +15906,8 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 91,
-        "staleness": 0.125,
+        "activityDays": 92,
+        "staleness": 0.126,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -15975,7 +15976,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 4,
+        "activityDays": 5,
         "staleness": 0.006,
         "issuesSub": 0.192,
         "prsSub": 0,
@@ -16115,7 +16116,7 @@
       "npmError": null,
       "score": 0,
       "breakdown": {
-        "activityDays": 47,
+        "activityDays": 48,
         "staleness": 0.065,
         "issuesSub": 0,
         "prsSub": 0,
@@ -16185,7 +16186,7 @@
       "npmError": null,
       "score": 0.1,
       "breakdown": {
-        "activityDays": 69,
+        "activityDays": 70,
         "staleness": 0.095,
         "issuesSub": 0.121,
         "prsSub": 0,
