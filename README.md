@@ -116,7 +116,9 @@ tells you how many were excluded. Set `publishedOnly: false` to include them.
 paths: exact dirs and a single trailing `/*`). A member carries its own npm
 metrics (downloads, publish dates, maintainers) but **inherits the parent repo's
 GitHub metrics** — stars, issues, and PRs are repo-level and can't be split per
-package, so sibling packages in one monorepo share those signals. The workspace
+package, so sibling packages in one monorepo share those signals. When the repo
+also has a reported, non-deprecated root package (e.g. `@11ty/eleventy`), the root
+gets all issue and PR counts and the members report 0. The workspace
 root itself (usually `private: true` with no name) is filtered as normal, and
 each member records its `workspacePath` in the JSON. This is what surfaces
 packages like `@11ty/eleventy-utils` that live only inside a monorepo.
@@ -247,7 +249,7 @@ shaped these ways:
   of items move the needle but a huge pile doesn't just peg the ceiling.
 - **PR-weighted** (`backlogWeights`, default issues 0.3 / PRs 0.7): an ignored PR
   is a stronger "not maintained" signal than an open issue.
-- **Split across monorepos**: counts are divided by the repo's published packages (`repoPackageCount`).
+- **Split across monorepos**: counts go to the root package when there is one, otherwise they are divided by the repo's published packages (`repoPackageCount`).
 
 (Security vulnerabilities are handled by a separate term — see below — because
 they should surface even on an actively-maintained repo.)

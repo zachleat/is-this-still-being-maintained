@@ -18,7 +18,7 @@ import {
   fetchDownloadHistory,
   fetchDownloadsAllTime,
 } from "./lib/npm.js";
-import { HEALTHY_BELOW, healthRatingFor, scoreProject } from "./lib/score.js";
+import { assignRepoCounts, HEALTHY_BELOW, healthRatingFor, scoreProject } from "./lib/score.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -628,15 +628,21 @@ async function main() {
     return project;
   });
 
-  const packagesPerRepo = new Map();
-  for (const p of unscored) {
-    if (!p.published) continue;
-    packagesPerRepo.set(p.nameWithOwner, (packagesPerRepo.get(p.nameWithOwner) ?? 0) + 1);
-  }
-  const projects = unscored.map((p) => {
-    const project = { ...p, repoPackageCount: packagesPerRepo.get(p.nameWithOwner) ?? 1 };
-    return { ...project, ...scoreProject(project, scoring) };
-  });
+  // By default only report packages actually published to npm; a repo with a
+  // package.json but no npm release (demos, starters) is dropped. Note that
+  // "downloads-error" packages ARE published, so they're kept.
+  const publishedOnly = options.publishedOnly !== false;
+  const isReported = (p) =>
+    !publishedOnly ||
+    p.published ||
+    p.isTemplate ||
+    keepSet.has(p.nameWithOwner) ||
+    pkgKeepSet.has(p.packageName);
+
+  const projects = assignRepoCounts(unscored, isReported).map((p) => ({
+    ...p,
+    ...scoreProject(p, scoring),
+  }));
 
   projects.sort((a, b) => b.score - a.score);
 
@@ -647,19 +653,7 @@ async function main() {
     return m;
   }, {});
 
-  // By default only report packages actually published to npm; a repo with a
-  // package.json but no npm release (demos, starters) is dropped. Note that
-  // "downloads-error" packages ARE published, so they're kept.
-  const publishedOnly = options.publishedOnly !== false;
-  const reported = publishedOnly
-    ? projects.filter(
-        (p) =>
-          p.published ||
-          p.isTemplate ||
-          keepSet.has(p.nameWithOwner) ||
-          pkgKeepSet.has(p.packageName),
-      )
-    : projects;
+  const reported = projects.filter(isReported);
 
   // Table -> stdout, worst-first by score.
   renderTable(reported, color, args.limit);
@@ -905,8 +899,9 @@ async function main() {
   }
   const currentYm = generatedAt.slice(0, 7);
   const active = sorted.filter((p) => !p.isArchived && !p.npmDeprecated);
-  // Issues and PRs are repo-level, so workspace packages would double count.
-  const activeRepos = [...new Map(active.map((p) => [p.url, p])).values()];
+  // Issues and PRs are repo-level, so count each repo once, with the root package (sorted last) taking precedence.
+  const rootsLast = [...active].sort((a, b) => !a.workspacePath - !b.workspacePath);
+  const activeRepos = [...new Map(rootsLast.map((p) => [p.url, p])).values()];
   const snapshotMonthly = (key, projects, field) => {
     const byMonth = new Map();
     const prev = prevAggregate?.[key];

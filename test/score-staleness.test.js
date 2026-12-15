@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { healthRatingFor, scoreProject } from "../lib/score.js";
+import { assignRepoCounts, healthRatingFor, scoreProject } from "../lib/score.js";
 
 const { scoring } = JSON.parse(
   readFileSync(new URL("../config.sample.json", import.meta.url), "utf8"),
@@ -71,6 +71,19 @@ test("monorepo packages split the repo backlog evenly", () => {
   const shared = { ...base, openIssues: 40, openPRs: 8, repoPackageCount: 8 };
   const single = { ...base, openIssues: 5, openPRs: 1 };
   assert.equal(scoreProject(shared, scoring, now).score, scoreProject(single, scoring, now).score);
+});
+
+test("a root package takes all of the repo's issue and PR counts", () => {
+  const repo = { nameWithOwner: "a/b", openIssues: 16, closedIssues: 9, openPRs: 2, mergedPRs: 3, closedPRs: 1, published: true };
+  const member = { ...repo, workspacePath: "packages/c" };
+  const pick = (projects) => projects.map((p) => [p.openIssues, p.closedIssues, p.openPRs, p.repoPackageCount]);
+  assert.deepEqual(pick(assignRepoCounts([member, { ...repo, workspacePath: null }])), [
+    [0, 0, 0, 1],
+    [16, 9, 2, 1],
+  ]);
+  const split = [[16, 9, 2, 2], [16, 9, 2, 2]];
+  assert.deepEqual(pick(assignRepoCounts([member, member])), split);
+  assert.deepEqual(pick(assignRepoCounts([member, { ...repo, npmDeprecated: true }])), split);
 });
 
 test("health rating is the percentage of scores below 10", () => {
