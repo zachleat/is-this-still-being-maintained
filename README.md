@@ -247,6 +247,7 @@ shaped these ways:
   of items move the needle but a huge pile doesn't just peg the ceiling.
 - **PR-weighted** (`backlogWeights`, default issues 0.3 / PRs 0.7): an ignored PR
   is a stronger "not maintained" signal than an open issue.
+- **Split across monorepos**: counts are divided by the repo's published packages (`repoPackageCount`).
 
 (Security vulnerabilities are handled by a separate term — see below — because
 they should surface even on an actively-maintained repo.)
@@ -269,7 +270,7 @@ something ranked where it did.
 security)`. So security is its **own** term, not part of `demand` — it **bypasses
 the staleness gate**, because an unpatched vulnerability is urgent even on an
 actively-pushed repo. `security = securitySub × securityWeight` (default
-`securityWeight` 0.5), where `securitySub` is the log-scaled runtime alert count
+`securityWeight` 1), where `securitySub` is the log-scaled runtime alert count
 (`vulnerabilitiesSaturation` 10). A vulnerable-but-active package now surfaces on
 its `security` term even when `neglect` is ~0.
 

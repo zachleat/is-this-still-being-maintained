@@ -53,3 +53,22 @@ test("a signal can be ignored through stalenessWeights", () => {
 test("configs without stalenessWeights use the defaults", () => {
   assert.equal(staleness({ stable: 730, push: 0 }, { stalenessWeights: undefined }), 0.9);
 });
+
+test("audit findings outweigh an old publish with the same backlog", () => {
+  const base = { openIssues: 10, openPRs: 5, downloads: 1000, stars: 10 };
+  const old = { ...base, lastStablePublish: daysAgo(1460), pushedAt: daysAgo(1460) };
+  const vulnerable = {
+    ...base,
+    lastStablePublish: daysAgo(0),
+    pushedAt: daysAgo(0),
+    openVulnerabilities: 3,
+  };
+  assert.ok(scoreProject(vulnerable, scoring, now).score > scoreProject(old, scoring, now).score);
+});
+
+test("monorepo packages split the repo backlog evenly", () => {
+  const base = { downloads: 1000, stars: 10, lastStablePublish: daysAgo(730) };
+  const shared = { ...base, openIssues: 40, openPRs: 8, repoPackageCount: 8 };
+  const single = { ...base, openIssues: 5, openPRs: 1 };
+  assert.equal(scoreProject(shared, scoring, now).score, scoreProject(single, scoring, now).score);
+});

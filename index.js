@@ -504,7 +504,7 @@ async function main() {
     return customElementsPattern.test(text) && defineCallPattern.test(text);
   };
 
-  const projects = withMeta.map((entry) => {
+  const unscored = withMeta.map((entry) => {
     const { repo, meta, error } = entry;
     const source = meta ? isSource(entry) : false;
     const owned = isOwned(meta);
@@ -625,8 +625,17 @@ async function main() {
       npmError: error || (downloadError ? `downloads: ${downloadError}` : null),
     };
 
-    const { score, breakdown } = scoreProject(project, scoring);
-    return { ...project, score, breakdown };
+    return project;
+  });
+
+  const packagesPerRepo = new Map();
+  for (const p of unscored) {
+    if (!p.published) continue;
+    packagesPerRepo.set(p.nameWithOwner, (packagesPerRepo.get(p.nameWithOwner) ?? 0) + 1);
+  }
+  const projects = unscored.map((p) => {
+    const project = { ...p, repoPackageCount: packagesPerRepo.get(p.nameWithOwner) ?? 1 };
+    return { ...project, ...scoreProject(project, scoring) };
   });
 
   projects.sort((a, b) => b.score - a.score);
