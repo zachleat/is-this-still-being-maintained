@@ -24,6 +24,11 @@
     },
     "backlogFloor": 0,
     "fullyStaleDays": 730,
+    "stalenessWeights": {
+      "stablePublish": 0.7,
+      "prereleasePublish": 0.2,
+      "push": 0.1
+    },
     "issuesSaturation": 300,
     "prsSaturation": 60,
     "vulnerabilitiesSaturation": 10,

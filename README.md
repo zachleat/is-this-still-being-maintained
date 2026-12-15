@@ -207,8 +207,9 @@ attention = max(neglect, security)
 neglect   = staleness × demand
 ```
 
-- **staleness** (0–1): days since the most recent git push *or* npm publish,
-  ramping to 1.0 at `fullyStaleDays` (default 730 = 2 years).
+- **staleness** (0–1): days since the last stable npm publish, prerelease publish, and git
+  push, blended by `stalenessWeights` (default 0.7 / 0.2 / 0.1),
+  each ramping to 1.0 at `fullyStaleDays` (default 730 = 2 years).
 - **demand** (`backlogFloor`–1): how much open work is piling up — see below.
 - **security** (0–`securityWeight`): open runtime vulnerabilities, a separate
   term that ignores staleness — see [Security](#security-a-separate-staleness-independent-term).
@@ -306,13 +307,10 @@ for, and it already emails you.
 
 ### A note on "staleness"
 
-Staleness uses the **most recent** of a git push or a **stable** npm publish (the
-`latest` dist-tag). Prerelease publishes (alphas/betas) are deliberately ignored
-in the score — a package that only ships prereleases isn't counted as "released"
-— but frequent prerelease work still keeps a repo fresh via its git `pushedAt`.
-The report still records the prerelease dates (`lastPublish` /
-`lastPublishVersion`); they're just not fed into staleness. To use them anyway,
-point `activityDays` in `lib/score.js` back at `project.lastPublish`.
+For npm packages, the last **stable** publish (the `latest` dist-tag) dominates, so
+prereleases and unreleased commits only partly offset an old release. Set a weight to
+`0` in `stalenessWeights` to ignore that signal. Unpublished repos use the last git
+push alone.
 
 ## Caching
 
