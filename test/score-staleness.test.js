@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { scoreProject } from "../lib/score.js";
+import { healthRatingFor, scoreProject } from "../lib/score.js";
 
 const { scoring } = JSON.parse(
   readFileSync(new URL("../config.sample.json", import.meta.url), "utf8"),
@@ -71,4 +71,9 @@ test("monorepo packages split the repo backlog evenly", () => {
   const shared = { ...base, openIssues: 40, openPRs: 8, repoPackageCount: 8 };
   const single = { ...base, openIssues: 5, openPRs: 1 };
   assert.equal(scoreProject(shared, scoring, now).score, scoreProject(single, scoring, now).score);
+});
+
+test("health rating is the percentage of scores below 10", () => {
+  assert.equal(healthRatingFor([0, 9.9, 10, 49.2]), 50);
+  assert.equal(healthRatingFor([]), 100);
 });

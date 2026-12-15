@@ -18,7 +18,7 @@ import {
   fetchDownloadHistory,
   fetchDownloadsAllTime,
 } from "./lib/npm.js";
-import { scoreProject } from "./lib/score.js";
+import { HEALTHY_BELOW, healthRatingFor, scoreProject } from "./lib/score.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -676,22 +676,10 @@ async function main() {
   );
   const generatedAt = new Date().toISOString();
 
-  // Cumulative Health Rating (0–100, higher = better maintained): the plain mean
-  // of per-package health (100 − score), counting every package equally.
-  // Deliberately NOT download-weighted — npm downloads are power-law distributed,
-  // so a handful of mega-packages would own the score and a long tail of
-  // abandoned packages would barely register. Each package's own `score` already
-  // scales by importance, so popularity is still represented.
-  const healthRaw = sorted.length
-    ? sorted.reduce((sum, p) => sum + (100 - p.score), 0) / sorted.length
-    : 100;
-  const healthRating = Math.round(healthRaw * 10) / 10;
-
   // Per-package neglect-score history, from the previous report loaded earlier:
   // keep the last 10 scores. If that report was generated on the same calendar
   // day, replace its newest entry (so same-day reruns don't pile up); else append.
   const prevHistory = new Map();
-  let prevHealthHistory = [];
   const prevWeekly = new Map();
   let sameDay = false;
   // Monday (UTC) of the ISO week containing `iso`, as YYYY-MM-DD.
@@ -706,9 +694,6 @@ async function main() {
     const prev = prevReport;
     if (prev) {
       sameDay = prev.generatedAt?.slice(0, 10) === generatedAt.slice(0, 10);
-      if (Array.isArray(prev.healthRatingHistory)) {
-        prevHealthHistory = prev.healthRatingHistory;
-      }
       for (const p of prev.projects || []) {
         if (p.packageName && Array.isArray(p.scoreHistory)) {
           prevHistory.set(p.packageName, p.scoreHistory);
@@ -733,7 +718,16 @@ async function main() {
     else weekly.push(p.score);
     p.scoreHistoryWeekly = weekly.slice(-26);
   }
-  const healthRatingHistory = appendOrReplace(prevHealthHistory, healthRating);
+  // Archiving declares a repo finished, so it can't count for or against the rating.
+  const rated = sorted.filter((p) => !p.isArchived);
+  const healthRating = healthRatingFor(rated.map((p) => p.score));
+  // Derived from package scores, so every entry uses the current definition of the rating.
+  const historyLength = Math.max(1, ...rated.map((p) => p.scoreHistory.length));
+  const healthRatingHistory = Array.from({ length: historyLength }, (_, i) =>
+    healthRatingFor(
+      rated.map((p) => p.scoreHistory.at(i - historyLength)).filter((score) => score !== undefined),
+    ),
+  );
 
   // Archived repos with no project of their own (e.g. superseded by a monorepo) still hold stars and history worth totaling.
   const reportedRepos = new Set(sorted.map((p) => p.nameWithOwner));
@@ -986,8 +980,8 @@ async function main() {
     healthRating >= 70 ? "32" : healthRating >= 40 ? "33" : "31";
   console.error(
     c("1", "\nHealth Rating: ") +
-      c(healthColor, `${healthRating.toFixed(1)} / 100`) +
-      c("2", ` — average health of ${sorted.length} packages (higher is better)`),
+      c(healthColor, healthRating.toFixed(1)) +
+      c("2", `% of ${rated.length} active packages score below ${HEALTHY_BELOW} (higher is better)`),
   );
 
   // List the shortnames of every discovered repo left out of the report, grouped

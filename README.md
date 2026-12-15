@@ -329,17 +329,8 @@ in on a transient API failure instead of failing the whole run.
 
 - **stdout**: a cumulative **Health Rating** headline, then a table sorted
   worst-first by score, colored (red ≥60, yellow ≥30).
-- **Health Rating** (`healthRating`, also a top-level field in `report.json`): a
-  single 0–100 measure of how maintained *all* your packages are — the plain mean
-  of per-package health (`100 − score`), counting every package equally. Higher
-  is better.
-
-  It is deliberately **not** download-weighted. npm downloads are power-law
-  distributed, so weighting by them lets a handful of mega-packages own the score
-  and a long tail of abandoned packages barely register (for the `react` org that
-  was the difference between 96.9 and 86.7, with the top 5 packages holding 60%
-  of the weight). Popularity is still represented, because each package's own
-  `score` is already scaled by importance.
+- **Health Rating** (`healthRating`, also a top-level field in `report.json`): the
+  percentage of packages in non-archived repos that score below 10. Higher is better.
 - **`docs/report.json`** (directory set by `outputDir`, created if
   missing; override the full path with `--json`): `{ config, count, projects[] }`,
   each project carrying raw metrics + `score` + `breakdown`. Projects are sorted
@@ -353,7 +344,7 @@ so you can see a package trending better or worse over time. It's persisted by
 reading the previous `report.json`: a run on a **new calendar day** appends the
 current score, while a **same-day rerun replaces** the newest entry (using the
 report's `generatedAt`, so reruns don't pile up). Oldest drops off past 10. The
-top-level **`healthRatingHistory`** tracks the overall Health Rating the same way.
+top-level **`healthRatingHistory`** is the Health Rating calculated from those same entries.
 
 **`scoreHistoryWeekly`** keeps the last score of each ISO week (Monday start, UTC) for 26 weeks, replacing its newest entry when a run lands in the week named by the top-level **`scoreHistoryWeeklyEnd`**. `node scripts/backfill-weekly-scores.js` rebuilds it from the git history of `docs/report.json`.
 
