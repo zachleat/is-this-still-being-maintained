@@ -606,6 +606,8 @@ async function main() {
       firstPublish: npm?.firstPublish || null,
       latestVersion: npm?.latestVersion || null,
       npmDeprecated: npm?.npmDeprecated ?? null,
+      stableProvenance: npm?.stableProvenance ?? null,
+      prereleaseProvenance: npm?.prereleaseProvenance ?? null,
       publishCount: npm?.publishCount ?? null,
       prereleaseVersion: npm?.prereleaseVersion || null,
       prerelease: npm?.prerelease || false,

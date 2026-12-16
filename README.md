@@ -366,6 +366,8 @@ Each published package carries **`npmDeprecated`** — `true` when its `latest`
 version is marked deprecated on npm (`null` for anything not published). This is
 **reported only**: it does not feed the score, filtering, or any other logic.
 
+Each published package carries **`stableProvenance`** and **`prereleaseProvenance`** — `true` when `lastStablePublishVersion` / `prereleaseVersion` was published to npm with [provenance](https://docs.npmjs.com/generating-provenance-statements), `null` when there is no such version. Reported only.
+
 Each published package carries **`releaseUrl`** — the GitHub release matching
 `lastPublishVersion`, trying tags `v{version}`, `{version}`, `{name}@{version}`,
 `{name}@v{version}`, then for workspace packages `{folder}@{version}` and
