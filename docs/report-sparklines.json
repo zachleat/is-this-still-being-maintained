@@ -1,5 +1,5 @@
 {
-  "count": 97,
+  "count": 98,
   "packages": {
     "@11ty/advent-calendar": {
       "publishCount": 6,
@@ -2764,9 +2764,9 @@
       }
     },
     "@11ty/gray-matter": {
-      "publishCount": 6,
+      "publishCount": 8,
       "firstPublish": "2025-05-12T15:10:07.375Z",
-      "lastPublish": "2026-07-29T22:14:44.480Z",
+      "lastPublish": "2026-12-16T16:46:18.140Z",
       "monthlyReleases": {
         "start": "2025-05",
         "counts": [
@@ -2784,7 +2784,12 @@
           1,
           0,
           1,
-          1
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
         ]
       },
       "monthlyDownloads": {
@@ -3501,6 +3506,25 @@
         "counts": [
           6
         ]
+      }
+    },
+    "@11ty/posthtml-core": {
+      "publishCount": 2,
+      "firstPublish": "2026-12-16T16:30:03.856Z",
+      "lastPublish": "2026-12-16T16:37:06.057Z",
+      "monthlyReleases": {
+        "start": "2026-12",
+        "counts": [
+          2
+        ]
+      },
+      "monthlyDownloads": {
+        "start": null,
+        "counts": []
+      },
+      "monthlyCdnHits": {
+        "start": null,
+        "counts": []
       }
     },
     "@11ty/posthtml-match-selector": {
