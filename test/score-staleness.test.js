@@ -86,7 +86,8 @@ test("a root package takes all of the repo's issue and PR counts", () => {
   assert.deepEqual(pick(assignRepoCounts([member, { ...repo, npmDeprecated: true }])), split);
 });
 
-test("health rating is the percentage of scores below 10", () => {
-  assert.equal(healthRatingFor([0, 9.9, 10, 49.2]), 50);
+test("health rating loses half a point per full 10% of each score", () => {
+  assert.equal(healthRatingFor([0, 9.9, 10, 20, 39.9]), 97);
+  assert.equal(healthRatingFor(Array(21).fill(100)), 0);
   assert.equal(healthRatingFor([]), 100);
 });

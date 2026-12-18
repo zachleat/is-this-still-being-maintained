@@ -18,7 +18,7 @@ import {
   fetchDownloadHistory,
   fetchDownloadsAllTime,
 } from "./lib/npm.js";
-import { assignRepoCounts, HEALTHY_BELOW, healthRatingFor, scoreProject } from "./lib/score.js";
+import { assignRepoCounts, healthRatingFor, scoreProject } from "./lib/score.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -977,8 +977,8 @@ async function main() {
     healthRating >= 70 ? "32" : healthRating >= 40 ? "33" : "31";
   console.error(
     c("1", "\nHealth Rating: ") +
-      c(healthColor, healthRating.toFixed(1)) +
-      c("2", `% of ${rated.length} active packages score below ${HEALTHY_BELOW} (higher is better)`),
+      c(healthColor, healthRating) +
+      c("2", `/100 across ${rated.length} active packages (higher is better)`),
   );
 
   // List the shortnames of every discovered repo left out of the report, grouped
