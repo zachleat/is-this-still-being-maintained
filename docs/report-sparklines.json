@@ -1,5 +1,5 @@
 {
-  "count": 98,
+  "count": 99,
   "packages": {
     "@11ty/advent-calendar": {
       "publishCount": 6,
@@ -372,6 +372,25 @@
         ]
       }
     },
+    "@11ty/dom-diff": {
+      "publishCount": 2,
+      "firstPublish": "2026-12-18T22:24:24.153Z",
+      "lastPublish": "2026-12-18T22:37:55.718Z",
+      "monthlyReleases": {
+        "start": "2026-12",
+        "counts": [
+          2
+        ]
+      },
+      "monthlyDownloads": {
+        "start": null,
+        "counts": []
+      },
+      "monthlyCdnHits": {
+        "start": null,
+        "counts": []
+      }
+    },
     "@11ty/eleventy": {
       "publishCount": 223,
       "firstPublish": "2018-01-09T14:36:27.855Z",
@@ -699,9 +718,9 @@
       }
     },
     "@11ty/eleventy-dev-server": {
-      "publishCount": 45,
+      "publishCount": 46,
       "firstPublish": "2022-03-08T22:41:37.867Z",
-      "lastPublish": "2026-12-18T16:27:27.477Z",
+      "lastPublish": "2026-12-18T22:48:24.348Z",
       "monthlyReleases": {
         "start": "2022-03",
         "counts": [
@@ -762,7 +781,7 @@
           1,
           5,
           1,
-          2
+          3
         ]
       },
       "monthlyDownloads": {
