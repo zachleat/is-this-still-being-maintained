@@ -80,6 +80,18 @@ test("open feature requests are not penalized", () => {
   assert.equal(scoreProject(withFeatures, scoring, now).score, scoreProject(bugsOnly, scoring, now).score);
 });
 
+test("issue types weight the backlog", () => {
+  const base = { downloads: 1000, stars: 10, openPRs: 1, lastStablePublish: daysAgo(730) };
+  const score = (p) => scoreProject({ ...base, ...p }, scoring, now).score;
+  // Untyped issues count as bugs, so typing an issue Bug changes nothing.
+  assert.equal(score({ openIssues: 12, openBugIssues: 12 }), score({ openIssues: 12 }));
+  // A task counts half, and a feature request counts as nothing.
+  assert.equal(score({ openIssues: 12, openTaskIssues: 12 }), score({ openIssues: 6 }));
+  assert.equal(score({ openIssues: 12, openFeatureIssues: 12 }), score({ openIssues: 0 }));
+  // An inconsistent total can't push the backlog below zero.
+  assert.equal(score({ openIssues: 2, openFeatureIssues: 9 }), score({ openIssues: 0 }));
+});
+
 test("a root package takes all of the repo's issue and PR counts", () => {
   const repo = { nameWithOwner: "a/b", openIssues: 16, closedIssues: 9, openPRs: 2, mergedPRs: 3, closedPRs: 1, published: true };
   const member = { ...repo, workspacePath: "packages/c" };

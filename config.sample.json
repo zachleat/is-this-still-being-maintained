@@ -29,6 +29,12 @@
       "prereleasePublish": 0.2,
       "push": 0.1
     },
+    "issueTypeWeights": {
+      "bug": 1,
+      "feature": 0,
+      "task": 0.5,
+      "untyped": 1
+    },
     "issuesSaturation": 300,
     "prsSaturation": 60,
     "vulnerabilitiesSaturation": 10,
