@@ -73,6 +73,13 @@ test("monorepo packages split the repo backlog evenly", () => {
   assert.equal(scoreProject(shared, scoring, now).score, scoreProject(single, scoring, now).score);
 });
 
+test("open feature requests are not penalized", () => {
+  const base = { downloads: 1000, stars: 10, openPRs: 1, lastStablePublish: daysAgo(730) };
+  const withFeatures = { ...base, openIssues: 12, openFeatureIssues: 7 };
+  const bugsOnly = { ...base, openIssues: 5 };
+  assert.equal(scoreProject(withFeatures, scoring, now).score, scoreProject(bugsOnly, scoring, now).score);
+});
+
 test("a root package takes all of the repo's issue and PR counts", () => {
   const repo = { nameWithOwner: "a/b", openIssues: 16, closedIssues: 9, openPRs: 2, mergedPRs: 3, closedPRs: 1, published: true };
   const member = { ...repo, workspacePath: "packages/c" };

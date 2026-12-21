@@ -559,6 +559,7 @@ async function main() {
       sourceRepo: npm?.repository || null,
       stars: repo.stars,
       openIssues: repo.openIssues,
+      openFeatureIssues: repo.openFeatureIssues ?? 0,
       closedIssues: repo.closedIssues,
       openPRs: repo.openPRs,
       mergedPRs: repo.mergedPRs,
