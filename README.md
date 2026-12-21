@@ -252,7 +252,7 @@ shaped these ways:
 - **Type-weighted** (`issueTypeWeights`, default bug 1 / untyped 1 / task 0.5 /
   feature 0): GitHub's stock issue types say what an open issue is actually
   asking for. A bug report is real unaddressed work, a chore is half of one, and
-  a feature request is a wish, so it never counts against a project. An untyped
+  a feature request (type `Feature` or `Enhancement`) is a wish, so it never counts against a project. An untyped
   issue is assumed to be a bug until it's triaged.
 - **Split across monorepos**: counts go to the root package when there is one, otherwise they are divided by the repo's published packages (`repoPackageCount`).
 
