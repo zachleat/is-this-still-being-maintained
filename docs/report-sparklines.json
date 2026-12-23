@@ -1162,9 +1162,9 @@
       }
     },
     "@11ty/eleventy-plugin-bundle": {
-      "publishCount": 24,
+      "publishCount": 25,
       "firstPublish": "2023-02-02T21:47:47.519Z",
-      "lastPublish": "2026-11-18T17:17:06.666Z",
+      "lastPublish": "2026-12-22T23:51:43.442Z",
       "monthlyReleases": {
         "start": "2023-02",
         "counts": [
@@ -1213,6 +1213,7 @@
           0,
           1,
           0,
+          1,
           1
         ]
       },
@@ -1744,9 +1745,9 @@
       }
     },
     "@11ty/eleventy-plugin-rss": {
-      "publishCount": 31,
+      "publishCount": 32,
       "firstPublish": "2018-01-28T22:02:04.691Z",
-      "lastPublish": "2026-10-01T22:20:21.620Z",
+      "lastPublish": "2026-12-22T23:02:08.077Z",
       "monthlyReleases": {
         "start": "2018-01",
         "counts": [
@@ -1854,6 +1855,8 @@
           0,
           0,
           0,
+          0,
+          1,
           0,
           1
         ]
@@ -3556,13 +3559,13 @@
       }
     },
     "@11ty/posthtml-core": {
-      "publishCount": 2,
+      "publishCount": 3,
       "firstPublish": "2026-12-16T16:30:03.856Z",
-      "lastPublish": "2026-12-16T16:37:06.057Z",
+      "lastPublish": "2026-12-23T00:07:25.641Z",
       "monthlyReleases": {
         "start": "2026-12",
         "counts": [
-          2
+          3
         ]
       },
       "monthlyDownloads": {
@@ -3575,13 +3578,14 @@
       }
     },
     "@11ty/posthtml-match-selector": {
-      "publishCount": 2,
+      "publishCount": 3,
       "firstPublish": "2026-11-18T15:38:08.694Z",
-      "lastPublish": "2026-11-18T16:21:11.672Z",
+      "lastPublish": "2026-12-22T23:33:29.148Z",
       "monthlyReleases": {
         "start": "2026-11",
         "counts": [
-          2
+          2,
+          1
         ]
       },
       "monthlyDownloads": {
