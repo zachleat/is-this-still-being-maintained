@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T00:31:20.816Z",
-  "healthRating": 85,
+  "generatedAt": "2026-12-23T03:30:06.420Z",
+  "healthRating": 88,
   "healthRatingHistory": [
     97,
     93,
@@ -11,7 +11,7 @@
     92.5,
     93.5,
     95.5,
-    85
+    88
   ],
   "scoreHistoryWeeklyEnd": "2026-12-21",
   "config": {
@@ -359,7 +359,7 @@
       "breakdown": {
         "activityDays": 0,
         "publishDays": 4,
-        "staleness": 0.005,
+        "staleness": 0.006,
         "issuesSub": 0.035,
         "prsSub": 0,
         "backlogSeverity": 0.011,
@@ -427,7 +427,7 @@
       "productionDependencies": 0,
       "transitiveDependencies": 0,
       "repoCreatedAt": "2017-11-27T05:19:00Z",
-      "pushedAt": "2026-12-23T00:11:22Z",
+      "pushedAt": "2026-12-23T01:02:42Z",
       "lastPublish": "2026-12-11T14:59:58.340Z",
       "lastPublishVersion": "4.0.0-alpha.13",
       "recentPublishes": [
@@ -506,7 +506,7 @@
       "breakdown": {
         "activityDays": 0,
         "publishDays": 510,
-        "staleness": 0.492,
+        "staleness": 0.493,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -1197,7 +1197,7 @@
       "breakdown": {
         "activityDays": 0,
         "publishDays": 0,
-        "staleness": 0,
+        "staleness": 0.001,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -1241,20 +1241,25 @@
       "openBugIssues": 4,
       "openFeatureIssues": 5,
       "openTaskIssues": 3,
-      "closedIssues": 2698,
+      "closedIssues": 2699,
       "openPRs": 2,
       "mergedPRs": 401,
       "closedPRs": 248,
-      "openVulnerabilities": 5,
+      "openVulnerabilities": null,
       "auditSource": "deps.dev",
       "prereleaseVulnerabilities": 0,
-      "productionDependencies": 33,
-      "transitiveDependencies": 112,
+      "productionDependencies": 34,
+      "transitiveDependencies": null,
       "repoCreatedAt": "2017-11-27T05:19:00Z",
-      "pushedAt": "2026-12-23T00:11:22Z",
-      "lastPublish": "2026-12-11T14:57:20.174Z",
-      "lastPublishVersion": "4.0.0-alpha.13",
+      "pushedAt": "2026-12-23T01:02:42Z",
+      "lastPublish": "2026-12-23T00:59:01.399Z",
+      "lastPublishVersion": "3.2.0",
       "recentPublishes": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-23T00:59:01.399Z",
+          "releaseUrl": "https://github.com/11ty/buildawesome/releases/tag/v3.2.0"
+        },
         {
           "version": "4.0.0-alpha.13",
           "date": "2026-12-11T14:57:20.174Z",
@@ -1299,22 +1304,17 @@
           "version": "3.1.6",
           "date": "2026-06-02T22:02:44.312Z",
           "releaseUrl": "https://github.com/11ty/buildawesome/releases/tag/v3.1.6"
-        },
-        {
-          "version": "4.0.0-alpha.7",
-          "date": "2026-03-20T22:16:16.448Z",
-          "releaseUrl": "https://github.com/11ty/buildawesome/releases/tag/v4.0.0-alpha.7"
         }
       ],
-      "releaseUrl": "https://github.com/11ty/buildawesome/releases/tag/v4.0.0-alpha.13",
-      "lastStablePublish": "2026-11-03T15:58:04.113Z",
-      "lastStablePublishVersion": "3.1.8",
+      "releaseUrl": "https://github.com/11ty/buildawesome/releases/tag/v3.2.0",
+      "lastStablePublish": "2026-12-23T00:59:01.399Z",
+      "lastStablePublishVersion": "3.2.0",
       "firstPublish": "2018-01-09T14:36:27.855Z",
-      "latestVersion": "3.1.8",
+      "latestVersion": "3.2.0",
       "npmDeprecated": false,
       "stableProvenance": true,
       "prereleaseProvenance": true,
-      "publishCount": 223,
+      "publishCount": 224,
       "prereleaseVersion": "4.0.0-alpha.13",
       "prerelease": true,
       "downloads": 9958386,
@@ -1326,19 +1326,19 @@
       "npmStatus": "published",
       "npmError": null,
       "repoPackageCount": 1,
-      "score": 74.7,
+      "score": 0,
       "breakdown": {
         "activityDays": 0,
-        "publishDays": 49,
-        "staleness": 0.05,
+        "publishDays": 0,
+        "staleness": 0,
         "issuesSub": 0.412,
         "prsSub": 0.267,
         "backlogSeverity": 0.311,
         "demand": 0.311,
-        "neglect": 0.016,
-        "securitySub": 0.747,
-        "security": 0.747,
-        "attention": 0.747,
+        "neglect": 0,
+        "securitySub": 0,
+        "security": 0,
+        "attention": 0,
         "downloadsSub": 1,
         "starsSub": 1,
         "popularity": 1,
@@ -1354,7 +1354,7 @@
         1.6,
         1.5,
         1.6,
-        74.7
+        0
       ],
       "scoreHistoryWeekly": [
         0.1,
@@ -1379,7 +1379,7 @@
         0.1,
         0.1,
         1.6,
-        74.7
+        0
       ]
     },
     {
@@ -2331,7 +2331,7 @@
       "repoPackageCount": 1,
       "score": 2.4,
       "breakdown": {
-        "activityDays": 11,
+        "activityDays": 12,
         "publishDays": 62,
         "staleness": 0.078,
         "issuesSub": 0.449,
@@ -2488,7 +2488,7 @@
       "npmStatus": "published",
       "npmError": null,
       "repoPackageCount": 1,
-      "score": 9.9,
+      "score": 10,
       "breakdown": {
         "activityDays": 15,
         "publishDays": 385,
@@ -2516,7 +2516,7 @@
         11.7,
         11.6,
         9.9,
-        9.9
+        10
       ],
       "scoreHistoryWeekly": [
         2.1,
@@ -2541,7 +2541,7 @@
         0.6,
         0.2,
         11.7,
-        9.9
+        10
       ]
     },
     {
@@ -2898,7 +2898,7 @@
       "score": 6.4,
       "breakdown": {
         "activityDays": 1,
-        "publishDays": 817,
+        "publishDays": 818,
         "staleness": 0.9,
         "issuesSub": 0.248,
         "prsSub": 0.029,
@@ -3016,7 +3016,7 @@
       "score": 5.2,
       "breakdown": {
         "activityDays": 1,
-        "publishDays": 817,
+        "publishDays": 818,
         "staleness": 0.9,
         "issuesSub": 0.248,
         "prsSub": 0.029,
@@ -3134,7 +3134,7 @@
       "score": 7,
       "breakdown": {
         "activityDays": 1,
-        "publishDays": 817,
+        "publishDays": 818,
         "staleness": 0.9,
         "issuesSub": 0.248,
         "prsSub": 0.029,
@@ -3256,8 +3256,8 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 2419,
-        "publishDays": 2492,
+        "activityDays": 2420,
+        "publishDays": 2493,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -3502,7 +3502,7 @@
       "breakdown": {
         "activityDays": 1,
         "publishDays": 588,
-        "staleness": 0.725,
+        "staleness": 0.726,
         "issuesSub": 0.248,
         "prsSub": 0.029,
         "backlogSeverity": 0.095,
@@ -4206,7 +4206,7 @@
       "breakdown": {
         "activityDays": 0,
         "publishDays": 235,
-        "staleness": 0.289,
+        "staleness": 0.29,
         "issuesSub": 0.121,
         "prsSub": 0.169,
         "backlogSeverity": 0.154,
@@ -4524,7 +4524,7 @@
       "breakdown": {
         "activityDays": 1,
         "publishDays": 1102,
-        "staleness": 0.717,
+        "staleness": 0.718,
         "issuesSub": 0.248,
         "prsSub": 0.029,
         "backlogSeverity": 0.095,
@@ -4653,7 +4653,7 @@
       "breakdown": {
         "activityDays": 19,
         "publishDays": 136,
-        "staleness": 0.17,
+        "staleness": 0.171,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -5564,7 +5564,7 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 7,
+        "activityDays": 8,
         "publishDays": 62,
         "staleness": 0.078,
         "issuesSub": 0,
@@ -6910,9 +6910,14 @@
       "transitiveDependencies": null,
       "repoCreatedAt": "2022-03-05T04:44:02Z",
       "pushedAt": "2026-12-23T00:23:47Z",
-      "lastPublish": "2026-12-23T00:07:25.641Z",
-      "lastPublishVersion": "1.1.0",
+      "lastPublish": "2026-12-23T00:32:20.344Z",
+      "lastPublishVersion": "1.2.0",
       "recentPublishes": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-23T00:32:20.344Z",
+          "releaseUrl": "https://github.com/11ty/eleventy-utils/releases/tag/posthtml-core%401.2.0"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-23T00:07:25.641Z",
@@ -6929,15 +6934,15 @@
           "releaseUrl": "https://github.com/11ty/eleventy-utils/releases/tag/posthtml-core%401.0.0"
         }
       ],
-      "releaseUrl": "https://github.com/11ty/eleventy-utils/releases/tag/posthtml-core%401.1.0",
-      "lastStablePublish": "2026-12-23T00:07:25.641Z",
-      "lastStablePublishVersion": "1.1.0",
+      "releaseUrl": "https://github.com/11ty/eleventy-utils/releases/tag/posthtml-core%401.2.0",
+      "lastStablePublish": "2026-12-23T00:32:20.344Z",
+      "lastStablePublishVersion": "1.2.0",
       "firstPublish": "2026-12-16T16:30:03.856Z",
-      "latestVersion": "1.1.0",
+      "latestVersion": "1.2.0",
       "npmDeprecated": false,
       "stableProvenance": true,
       "prereleaseProvenance": null,
-      "publishCount": 3,
+      "publishCount": 4,
       "prereleaseVersion": null,
       "prerelease": false,
       "downloads": 766,
@@ -7171,7 +7176,7 @@
       "breakdown": {
         "activityDays": 0,
         "publishDays": 82,
-        "staleness": 0.101,
+        "staleness": 0.102,
         "issuesSub": 0.035,
         "prsSub": 0,
         "backlogSeverity": 0.011,
@@ -7705,15 +7710,15 @@
       "breakdown": {
         "activityDays": 0,
         "publishDays": null,
-        "staleness": 0,
+        "staleness": 0.001,
         "issuesSub": 0.748,
         "prsSub": 1,
         "backlogSeverity": 0.924,
         "demand": 0.924,
-        "neglect": 0,
+        "neglect": 0.001,
         "securitySub": 0,
         "security": 0,
-        "attention": 0,
+        "attention": 0.001,
         "downloadsSub": 0,
         "starsSub": 0.74,
         "popularity": 0.111,
@@ -7785,7 +7790,7 @@
       "productionDependencies": 0,
       "transitiveDependencies": 0,
       "repoCreatedAt": "2017-11-27T05:19:00Z",
-      "pushedAt": "2026-12-23T00:11:22Z",
+      "pushedAt": "2026-12-23T01:02:42Z",
       "lastPublish": "2026-12-11T14:58:21.067Z",
       "lastPublishVersion": "4.0.0-alpha.13",
       "recentPublishes": [
@@ -7859,7 +7864,7 @@
       "breakdown": {
         "activityDays": 0,
         "publishDays": 76,
-        "staleness": 0.076,
+        "staleness": 0.077,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -8293,8 +8298,8 @@
       "repoPackageCount": 1,
       "score": 0.8,
       "breakdown": {
-        "activityDays": 47,
-        "publishDays": 47,
+        "activityDays": 48,
+        "publishDays": 48,
         "staleness": 0.065,
         "issuesSub": 0.192,
         "prsSub": 0.169,
@@ -8428,7 +8433,7 @@
       "score": 1.2,
       "breakdown": {
         "activityDays": 107,
-        "publishDays": 148,
+        "publishDays": 149,
         "staleness": 0.198,
         "issuesSub": 0.243,
         "prsSub": 0,
@@ -8852,8 +8857,8 @@
       "repoPackageCount": 1,
       "score": 0.6,
       "breakdown": {
-        "activityDays": 47,
-        "publishDays": 47,
+        "activityDays": 48,
+        "publishDays": 48,
         "staleness": 0.065,
         "issuesSub": 0,
         "prsSub": 0.169,
@@ -8986,7 +8991,7 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 1138,
+        "activityDays": 1139,
         "publishDays": 1394,
         "staleness": 1,
         "issuesSub": 0,
@@ -9424,8 +9429,8 @@
       "score": 0,
       "breakdown": {
         "activityDays": 109,
-        "publishDays": 133,
-        "staleness": 0.179,
+        "publishDays": 134,
+        "staleness": 0.18,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -9637,7 +9642,7 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 368,
+        "activityDays": 369,
         "publishDays": null,
         "staleness": 0.505,
         "issuesSub": 0,
@@ -9767,7 +9772,7 @@
       "breakdown": {
         "activityDays": 106,
         "publishDays": 561,
-        "staleness": 0.706,
+        "staleness": 0.707,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -9847,7 +9852,7 @@
       "productionDependencies": null,
       "transitiveDependencies": null,
       "repoCreatedAt": "2026-10-23T22:15:24Z",
-      "pushedAt": "2026-12-22T18:26:54Z",
+      "pushedAt": "2026-12-23T00:41:11Z",
       "lastPublish": null,
       "lastPublishVersion": null,
       "recentPublishes": [],
@@ -10256,8 +10261,8 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 103,
-        "publishDays": 1154,
+        "activityDays": 104,
+        "publishDays": 1155,
         "staleness": 0.914,
         "issuesSub": 0,
         "prsSub": 0,
@@ -10416,7 +10421,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 106,
-        "publishDays": 1138,
+        "publishDays": 1139,
         "staleness": 0.915,
         "issuesSub": 0,
         "prsSub": 0,
@@ -10867,8 +10872,8 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 96,
-        "publishDays": 96,
+        "activityDays": 97,
+        "publishDays": 97,
         "staleness": 0.132,
         "issuesSub": 0,
         "prsSub": 0,
@@ -11003,9 +11008,9 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 54,
+        "activityDays": 55,
         "publishDays": 200,
-        "staleness": 0.254,
+        "staleness": 0.255,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -11162,9 +11167,9 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 397,
-        "publishDays": 397,
-        "staleness": 0.544,
+        "activityDays": 398,
+        "publishDays": 398,
+        "staleness": 0.545,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -11454,7 +11459,7 @@
       "breakdown": {
         "activityDays": 49,
         "publishDays": 49,
-        "staleness": 0.067,
+        "staleness": 0.068,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -11587,7 +11592,7 @@
       "score": 0,
       "breakdown": {
         "activityDays": 151,
-        "publishDays": 1037,
+        "publishDays": 1038,
         "staleness": 0.921,
         "issuesSub": 0,
         "prsSub": 0,
@@ -11735,8 +11740,8 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 2042,
-        "publishDays": 2042,
+        "activityDays": 2043,
+        "publishDays": 2043,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -12296,8 +12301,8 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 1601,
-        "publishDays": 1601,
+        "activityDays": 1602,
+        "publishDays": 1602,
         "staleness": 1,
         "issuesSub": 0,
         "prsSub": 0,
@@ -12715,8 +12720,8 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 3471,
-        "publishDays": 3669,
+        "activityDays": 3472,
+        "publishDays": 3670,
         "staleness": 1,
         "issuesSub": 0.121,
         "prsSub": 0,
@@ -13066,8 +13071,8 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 398,
-        "publishDays": 398,
+        "activityDays": 399,
+        "publishDays": 399,
         "staleness": 0.546,
         "issuesSub": 0,
         "prsSub": 0,
@@ -13174,7 +13179,7 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 867,
+        "activityDays": 868,
         "publishDays": null,
         "staleness": 1,
         "issuesSub": 0,
@@ -13582,7 +13587,7 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 867,
+        "activityDays": 868,
         "publishDays": null,
         "staleness": 1,
         "issuesSub": 0,
@@ -13684,7 +13689,7 @@
       "repoPackageCount": 1,
       "score": 0.1,
       "breakdown": {
-        "activityDays": 7,
+        "activityDays": 8,
         "publishDays": null,
         "staleness": 0.01,
         "issuesSub": 0.403,
@@ -14396,7 +14401,7 @@
       "productionDependencies": null,
       "transitiveDependencies": null,
       "repoCreatedAt": "2026-10-29T17:47:27Z",
-      "pushedAt": "2026-12-22T06:59:46Z",
+      "pushedAt": "2026-12-23T00:53:14Z",
       "lastPublish": null,
       "lastPublishVersion": null,
       "recentPublishes": [],
@@ -14422,9 +14427,9 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 1,
+        "activityDays": 0,
         "publishDays": null,
-        "staleness": 0.001,
+        "staleness": 0,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -14680,7 +14685,7 @@
       "breakdown": {
         "activityDays": 1,
         "publishDays": 47,
-        "staleness": 0.058,
+        "staleness": 0.059,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -14919,7 +14924,7 @@
       "productionDependencies": null,
       "transitiveDependencies": null,
       "repoCreatedAt": "2026-07-26T00:25:27Z",
-      "pushedAt": "2026-12-22T18:15:55Z",
+      "pushedAt": "2026-12-23T00:35:41Z",
       "lastPublish": null,
       "lastPublishVersion": null,
       "recentPublishes": [],
@@ -15376,7 +15381,7 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 135,
+        "activityDays": 136,
         "publishDays": 1409,
         "staleness": 0.919,
         "issuesSub": 0,
@@ -15723,7 +15728,7 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 1989,
+        "activityDays": 1990,
         "publishDays": null,
         "staleness": 1,
         "issuesSub": 0,
@@ -16086,7 +16091,7 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 111,
+        "activityDays": 112,
         "publishDays": 148,
         "staleness": 0.198,
         "issuesSub": 0,
@@ -16168,7 +16173,7 @@
       "productionDependencies": null,
       "transitiveDependencies": null,
       "repoCreatedAt": "2026-08-20T15:11:16Z",
-      "pushedAt": "2026-12-22T23:25:48Z",
+      "pushedAt": "2026-12-23T03:24:50Z",
       "lastPublish": null,
       "lastPublishVersion": null,
       "recentPublishes": [],
@@ -16271,7 +16276,7 @@
       "productionDependencies": 0,
       "transitiveDependencies": 0,
       "repoCreatedAt": "2026-08-20T15:11:16Z",
-      "pushedAt": "2026-12-22T23:25:48Z",
+      "pushedAt": "2026-12-23T03:24:50Z",
       "lastPublish": "2026-09-21T16:43:49.140Z",
       "lastPublishVersion": "1.1.0",
       "recentPublishes": [
@@ -17121,7 +17126,7 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 98,
+        "activityDays": 99,
         "publishDays": null,
         "staleness": 0.135,
         "issuesSub": 0,
@@ -17197,7 +17202,7 @@
       "productionDependencies": null,
       "transitiveDependencies": null,
       "repoCreatedAt": "2013-02-26T04:56:49Z",
-      "pushedAt": "2026-12-22T15:36:13Z",
+      "pushedAt": "2026-12-23T00:39:35Z",
       "lastPublish": null,
       "lastPublishVersion": null,
       "recentPublishes": [],
@@ -17225,7 +17230,7 @@
       "breakdown": {
         "activityDays": 0,
         "publishDays": null,
-        "staleness": 0.001,
+        "staleness": 0,
         "issuesSub": 0,
         "prsSub": 0,
         "backlogSeverity": 0,
@@ -17485,7 +17490,7 @@
       "repoPackageCount": 1,
       "score": 0,
       "breakdown": {
-        "activityDays": 108,
+        "activityDays": 109,
         "publishDays": null,
         "staleness": 0.149,
         "issuesSub": 0,
