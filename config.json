@@ -6,7 +6,6 @@
   "monitor": [],
   "exclude": [],
   "alwaysInclude": [
-    "zachleat/glyphhanger",
     "zachleat/resizeasaurus",
     "zachleat/flex-luthor",
     "zachleat/f2em.com",
@@ -44,7 +43,10 @@
   ],
   "alwaysIncludePackages": [
     "@awesome.me/buildawesome",
-    "@11ty/client"
+    "@11ty/client",
+    "glyphhanger",
+    "glyphhanger-core",
+    "@zachleat/turndown"
   ],
 
   "options": {
