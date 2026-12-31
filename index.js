@@ -9,7 +9,7 @@ import {
   fetchFilesAcrossRepos,
   fetchReleaseUrls,
 } from "./lib/github.js";
-import { auditPackages, pprAuditCounts } from "./lib/audit.js";
+import { auditPackages } from "./lib/audit.js";
 import { fetchCdnHistory } from "./lib/cdn.js";
 import { setDryRun } from "./lib/fetch.js";
 import {
@@ -358,7 +358,7 @@ async function main() {
   const publishedNames = publishedEntries.map((x) => x.repo.packageName);
 
   // Security: audit each published package's resolved dependency tree for known
-  // vulnerabilities (deps.dev + OSV.dev — no auth required). This measures what
+  // vulnerabilities (npm + OSV.dev — no auth required). This measures what
   // consumers actually install, so devDependencies are excluded by construction.
   // A prerelease ahead of `latest` is audited too, in the same pass.
   const auditTargets = publishedEntries.flatMap((x) =>
@@ -373,12 +373,6 @@ async function main() {
     duration: cacheDuration,
     concurrency: options.concurrency || 8,
   });
-  const pprCounts = await pprAuditCounts(options.pprFrameworks ?? ["11ty"]);
-  // PPR's count wins only when it audited the same stable version this report does.
-  const pprFor = (name, version) => {
-    const p = pprCounts.get(name);
-    return p && p.version === version ? p : null;
-  };
 
   // One lookup per distinct version: the last publish plus each recent publish.
   const releaseKey = (repo, version) =>
@@ -570,12 +564,8 @@ async function main() {
       // Only meaningful for actual npm packages, so templates / unpublished
       // repos / docs sites report null.
       openVulnerabilities: published
-        ? pprFor(repo.packageName, npm?.latestVersion)?.total ??
-          vulnByPackage.get(`${repo.packageName}@${npm?.latestVersion}`)
+        ? vulnByPackage.get(`${repo.packageName}@${npm?.latestVersion}`)
             ?.vulnerabilities ?? null
-        : null,
-      auditSource: published
-        ? pprFor(repo.packageName, npm?.latestVersion) ? "ppr" : "deps.dev"
         : null,
       // Same count for the highest prerelease ahead of `latest`; reported only, not scored.
       prereleaseVulnerabilities:

@@ -63,8 +63,7 @@ Options:
     "downloadsPeriod": "last-month",          // last-day | last-week | last-month
     "cacheDuration": "1h",                    // disk cache TTL: "1h", "1d", "60s", etc.
     "outputDir": "docs",                      // directory for report.json
-    "concurrency": 8,
-    "pprFrameworks": ["11ty"]                 // prototype-pollution-report frameworks (see Security)
+    "concurrency": 8
   },
 
   "scoring": { /* see below */ }
@@ -282,11 +281,11 @@ actively-pushed repo. `security = securitySub × securityWeight` (default
 its `security` term even when `neglect` is ~0.
 
 `openVulnerabilities` counts known-vulnerable dependencies in the package's
-**published** dependency tree — an `npm audit` equivalent assembled from two
-free, unauthenticated APIs:
+**published** dependency tree — an `npm audit` equivalent that needs no
+authentication:
 
-1. **[deps.dev](https://deps.dev)** resolves the published version's full
-   transitive dependency tree (no lockfile needed).
+1. **`npm install --package-lock-only`** resolves the published version's full
+   transitive dependency tree in a temporary folder, without peerDependencies.
 2. **[OSV.dev](https://osv.dev)** is batch-queried for advisories against those
    exact dependency versions.
 
@@ -302,8 +301,6 @@ Why this rather than GitHub's Dependabot alerts:
   there's nothing to filter out.
 - **npm packages only** — templates, unpublished repos, and docs sites report
   `null` and get no security signal.
-
-When [prototype-pollution-report](https://ppr.zachleat.dev/api/index.json) audited the same stable version within the last 2 days, its real `npm audit` total replaces the deps.dev count, and `auditSource` records which was used (`"ppr"` or `"deps.dev"`).
 
 `prereleaseVulnerabilities` is the same count for `prereleaseVersion`, the highest-semver prerelease ahead of `latest` (otherwise `null`), and isn't scored. That same prerelease sets `prerelease: true` and supplies `description`.
 
@@ -330,7 +327,9 @@ each owner/page is cached separately. To force a fresh pull, delete `.cache/` or
 set a shorter `cacheDuration`. If a request fails but an expired cache entry
 exists, eleventy-fetch falls back to the stale value rather than erroring — CI
 persists `.cache/` between runs (via `actions/cache`) specifically so this kicks
-in on a transient API failure instead of failing the whole run.
+in on a transient API failure instead of failing the whole run. Resolved
+dependency trees are the exception: an expired tree is never reused, and a failed
+`npm install` reports `null`.
 
 ## Output
 
